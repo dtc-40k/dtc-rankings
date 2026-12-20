@@ -972,6 +972,162 @@
         "rank": 5
       },
       {
+        "userId": "j8WphFYeF8",
+        "name": "Jort Kassies",
+        "numEvents": 6,
+        "armies": [
+          {
+            "name": "Adeptus Custodes",
+            "count": 4,
+            "score": 379.87,
+            "events": [
+              {
+                "name": "Madness in the middle",
+                "eventId": "6xvgs87zYbPU",
+                "numberOfRounds": 4,
+                "eventDtcScore": "94.89"
+              },
+              {
+                "name": "The Phoenix GT: End of Summer Showdown",
+                "eventId": "dxdECTvyLgQH",
+                "numberOfRounds": 5,
+                "eventDtcScore": "111.05"
+              },
+              {
+                "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
+                "eventId": "v8uZ5pThBjTK",
+                "numberOfRounds": 5,
+                "eventDtcScore": "101.53"
+              },
+              {
+                "name": "Xterminatus before Xmas",
+                "eventId": "yj0Gx1XG48Ka",
+                "numberOfRounds": 3,
+                "eventDtcScore": "72.40"
+              }
+            ]
+          },
+          {
+            "name": "Grey Knights",
+            "count": 1,
+            "score": 57.6,
+            "events": [
+              {
+                "name": "Wardice RTT Charlie",
+                "eventId": "fcwLzvSN2f6e",
+                "numberOfRounds": 3,
+                "eventDtcScore": "57.60"
+              }
+            ]
+          },
+          {
+            "name": "T'au Empire",
+            "count": 1,
+            "score": 50.4,
+            "events": [
+              {
+                "name": "Wardice RTT Alpha",
+                "eventId": "tRPqURXNCppX",
+                "numberOfRounds": 3,
+                "eventDtcScore": "50.40"
+              }
+            ]
+          }
+        ],
+        "teams": [
+          {
+            "name": "The Order",
+            "count": 6
+          }
+        ],
+        "events": [
+          {
+            "name": "The Phoenix GT: End of Summer Showdown",
+            "eventId": "dxdECTvyLgQH",
+            "numberOfRounds": 5,
+            "eventDtcScore": "111.05",
+            "eventHobbyScore": "0.00",
+            "userId": "j8WphFYeF8",
+            "rank": 5,
+            "army": "Adeptus Custodes",
+            "team": "The Order",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
+            "eventId": "v8uZ5pThBjTK",
+            "numberOfRounds": 5,
+            "eventDtcScore": "101.53",
+            "eventHobbyScore": "0.00",
+            "userId": "j8WphFYeF8",
+            "rank": 9,
+            "army": "Adeptus Custodes",
+            "team": "The Order",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Madness in the middle",
+            "eventId": "6xvgs87zYbPU",
+            "numberOfRounds": 4,
+            "eventDtcScore": "94.89",
+            "eventHobbyScore": "0.00",
+            "userId": "j8WphFYeF8",
+            "rank": 2,
+            "army": "Adeptus Custodes",
+            "team": "The Order",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Xterminatus before Xmas",
+            "eventId": "yj0Gx1XG48Ka",
+            "numberOfRounds": 3,
+            "eventDtcScore": "72.40",
+            "eventHobbyScore": "0.00",
+            "userId": "j8WphFYeF8",
+            "rank": 1,
+            "army": "Adeptus Custodes",
+            "team": "The Order",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Wardice RTT Charlie",
+            "eventId": "fcwLzvSN2f6e",
+            "numberOfRounds": 3,
+            "eventDtcScore": "57.60",
+            "eventHobbyScore": "0.00",
+            "userId": "j8WphFYeF8",
+            "rank": 5,
+            "army": "Grey Knights",
+            "team": "The Order",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Wardice RTT Alpha",
+            "eventId": "tRPqURXNCppX",
+            "numberOfRounds": 3,
+            "eventDtcScore": "50.40",
+            "eventHobbyScore": "0.00",
+            "userId": "j8WphFYeF8",
+            "rank": 7,
+            "army": "T'au Empire",
+            "team": "The Order",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          }
+        ],
+        "numWins": 19,
+        "totalRank": 29,
+        "averageRank": "4.8",
+        "dtcScore": "487.87",
+        "hobbyScore": "0.00",
+        "rank": 6
+      },
+      {
         "userId": "aXodFjn9lU",
         "name": "Christian Domburg",
         "numEvents": 10,
@@ -1214,7 +1370,7 @@
         "averageRank": "7.8",
         "dtcScore": "483.20",
         "hobbyScore": "0.00",
-        "rank": 6
+        "rank": 7
       },
       {
         "userId": "xHn0EUD2koXb",
@@ -1507,7 +1663,7 @@
         "averageRank": "14.4",
         "dtcScore": "475.94",
         "hobbyScore": "2.00",
-        "rank": 7
+        "rank": 8
       },
       {
         "userId": "ZRyVn8v3qG",
@@ -1682,7 +1838,7 @@
         "averageRank": "6.9",
         "dtcScore": "461.90",
         "hobbyScore": "14.00",
-        "rank": 8
+        "rank": 9
       },
       {
         "userId": "3QP4UY0C0M",
@@ -1926,7 +2082,7 @@
         "averageRank": "14.1",
         "dtcScore": "446.52",
         "hobbyScore": "0.00",
-        "rank": 9
+        "rank": 10
       },
       {
         "userId": "1G90AYL6C0",
@@ -2106,7 +2262,7 @@
         "averageRank": "10.0",
         "dtcScore": "423.76",
         "hobbyScore": "3.00",
-        "rank": 10
+        "rank": 11
       },
       {
         "userId": "95WJH9Q3KL",
@@ -2229,7 +2385,7 @@
         "averageRank": "6.0",
         "dtcScore": "422.32",
         "hobbyScore": "0.00",
-        "rank": 11
+        "rank": 12
       },
       {
         "userId": "fBbz9SqAAE",
@@ -2385,7 +2541,7 @@
         "averageRank": "4.5",
         "dtcScore": "419.50",
         "hobbyScore": "0.00",
-        "rank": 12
+        "rank": 13
       },
       {
         "userId": "TlATr9MSrX",
@@ -2508,143 +2664,6 @@
         "averageRank": "3.8",
         "dtcScore": "417.15",
         "hobbyScore": "5.00",
-        "rank": 13
-      },
-      {
-        "userId": "j8WphFYeF8",
-        "name": "Jort Kassies",
-        "numEvents": 5,
-        "armies": [
-          {
-            "name": "Adeptus Custodes",
-            "count": 3,
-            "score": 307.47,
-            "events": [
-              {
-                "name": "Madness in the middle",
-                "eventId": "6xvgs87zYbPU",
-                "numberOfRounds": 4,
-                "eventDtcScore": "94.89"
-              },
-              {
-                "name": "The Phoenix GT: End of Summer Showdown",
-                "eventId": "dxdECTvyLgQH",
-                "numberOfRounds": 5,
-                "eventDtcScore": "111.05"
-              },
-              {
-                "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
-                "eventId": "v8uZ5pThBjTK",
-                "numberOfRounds": 5,
-                "eventDtcScore": "101.53"
-              }
-            ]
-          },
-          {
-            "name": "Grey Knights",
-            "count": 1,
-            "score": 57.6,
-            "events": [
-              {
-                "name": "Wardice RTT Charlie",
-                "eventId": "fcwLzvSN2f6e",
-                "numberOfRounds": 3,
-                "eventDtcScore": "57.60"
-              }
-            ]
-          },
-          {
-            "name": "T'au Empire",
-            "count": 1,
-            "score": 50.4,
-            "events": [
-              {
-                "name": "Wardice RTT Alpha",
-                "eventId": "tRPqURXNCppX",
-                "numberOfRounds": 3,
-                "eventDtcScore": "50.40"
-              }
-            ]
-          }
-        ],
-        "teams": [
-          {
-            "name": "The Order",
-            "count": 5
-          }
-        ],
-        "events": [
-          {
-            "name": "The Phoenix GT: End of Summer Showdown",
-            "eventId": "dxdECTvyLgQH",
-            "numberOfRounds": 5,
-            "eventDtcScore": "111.05",
-            "eventHobbyScore": "0.00",
-            "userId": "j8WphFYeF8",
-            "rank": 5,
-            "army": "Adeptus Custodes",
-            "team": "The Order",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
-            "eventId": "v8uZ5pThBjTK",
-            "numberOfRounds": 5,
-            "eventDtcScore": "101.53",
-            "eventHobbyScore": "0.00",
-            "userId": "j8WphFYeF8",
-            "rank": 9,
-            "army": "Adeptus Custodes",
-            "team": "The Order",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "Madness in the middle",
-            "eventId": "6xvgs87zYbPU",
-            "numberOfRounds": 4,
-            "eventDtcScore": "94.89",
-            "eventHobbyScore": "0.00",
-            "userId": "j8WphFYeF8",
-            "rank": 2,
-            "army": "Adeptus Custodes",
-            "team": "The Order",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "Wardice RTT Charlie",
-            "eventId": "fcwLzvSN2f6e",
-            "numberOfRounds": 3,
-            "eventDtcScore": "57.60",
-            "eventHobbyScore": "0.00",
-            "userId": "j8WphFYeF8",
-            "rank": 5,
-            "army": "Grey Knights",
-            "team": "The Order",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "Wardice RTT Alpha",
-            "eventId": "tRPqURXNCppX",
-            "numberOfRounds": 3,
-            "eventDtcScore": "50.40",
-            "eventHobbyScore": "0.00",
-            "userId": "j8WphFYeF8",
-            "rank": 7,
-            "army": "T'au Empire",
-            "team": "The Order",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          }
-        ],
-        "numWins": 16,
-        "totalRank": 28,
-        "averageRank": "5.6",
-        "dtcScore": "415.47",
-        "hobbyScore": "0.00",
         "rank": 14
       },
       {
@@ -4226,6 +4245,136 @@
         "rank": 25
       },
       {
+        "userId": "5U542FLB8K",
+        "name": "justin budding",
+        "numEvents": 5,
+        "armies": [
+          {
+            "name": "Imperial Knights",
+            "count": 4,
+            "score": 242.47,
+            "events": [
+              {
+                "name": "Wardice RTT Delta",
+                "eventId": "LmYj1tq39SZs",
+                "numberOfRounds": 3,
+                "eventDtcScore": "69.38"
+              },
+              {
+                "name": "The Phoenix GT: End of Summer Showdown",
+                "eventId": "dxdECTvyLgQH",
+                "numberOfRounds": 5,
+                "eventDtcScore": "98.36"
+              },
+              {
+                "name": "Wardice RTT Charlie",
+                "eventId": "fcwLzvSN2f6e",
+                "numberOfRounds": 3,
+                "eventDtcScore": "14.40"
+              },
+              {
+                "name": "Xterminatus before Xmas",
+                "eventId": "yj0Gx1XG48Ka",
+                "numberOfRounds": 3,
+                "eventDtcScore": "60.33"
+              }
+            ]
+          },
+          {
+            "name": "Chaos Space Marines",
+            "count": 1,
+            "score": 20.31,
+            "events": [
+              {
+                "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
+                "eventId": "v8uZ5pThBjTK",
+                "numberOfRounds": 5,
+                "eventDtcScore": "20.31"
+              }
+            ]
+          }
+        ],
+        "teams": [
+          {
+            "name": "De Tafelridder",
+            "count": 5
+          }
+        ],
+        "events": [
+          {
+            "name": "The Phoenix GT: End of Summer Showdown",
+            "eventId": "dxdECTvyLgQH",
+            "numberOfRounds": 5,
+            "eventDtcScore": "98.36",
+            "eventHobbyScore": "0.00",
+            "userId": "5U542FLB8K",
+            "rank": 13,
+            "army": "Imperial Knights",
+            "team": "De Tafelridder",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Wardice RTT Delta",
+            "eventId": "LmYj1tq39SZs",
+            "numberOfRounds": 3,
+            "eventDtcScore": "69.38",
+            "eventHobbyScore": "0.00",
+            "userId": "5U542FLB8K",
+            "rank": 2,
+            "army": "Imperial Knights",
+            "team": "De Tafelridder",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Xterminatus before Xmas",
+            "eventId": "yj0Gx1XG48Ka",
+            "numberOfRounds": 3,
+            "eventDtcScore": "60.33",
+            "eventHobbyScore": "0.00",
+            "userId": "5U542FLB8K",
+            "rank": 5,
+            "army": "Imperial Knights",
+            "team": "De Tafelridder",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
+            "eventId": "v8uZ5pThBjTK",
+            "numberOfRounds": 5,
+            "eventDtcScore": "20.31",
+            "eventHobbyScore": "0.00",
+            "userId": "5U542FLB8K",
+            "rank": 53,
+            "army": "Chaos Space Marines",
+            "team": "De Tafelridder",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Wardice RTT Charlie",
+            "eventId": "fcwLzvSN2f6e",
+            "numberOfRounds": 3,
+            "eventDtcScore": "14.40",
+            "eventHobbyScore": "1.00",
+            "userId": "5U542FLB8K",
+            "rank": 17,
+            "army": "Imperial Knights",
+            "team": "De Tafelridder",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          }
+        ],
+        "numWins": 10.5,
+        "totalRank": 90,
+        "averageRank": "18.0",
+        "dtcScore": "262.78",
+        "hobbyScore": "1.00",
+        "rank": 26
+      },
+      {
         "userId": "Qarz0SmAlAEW",
         "name": "Alessio Carlos Velardi",
         "numEvents": 5,
@@ -4346,7 +4495,7 @@
         "averageRank": "10.4",
         "dtcScore": "260.33",
         "hobbyScore": "0.00",
-        "rank": 26
+        "rank": 27
       },
       {
         "userId": "FaF3dECqaz",
@@ -4469,7 +4618,323 @@
         "averageRank": "13.0",
         "dtcScore": "259.63",
         "hobbyScore": "0.00",
-        "rank": 27
+        "rank": 28
+      },
+      {
+        "userId": "ycayO2BvU5",
+        "name": "Ynze H",
+        "numEvents": 7,
+        "armies": [
+          {
+            "name": "Space Wolves",
+            "count": 4,
+            "score": 144.75,
+            "events": [
+              {
+                "name": "Madness in the middle",
+                "eventId": "6xvgs87zYbPU",
+                "numberOfRounds": 4,
+                "eventDtcScore": "45.19"
+              },
+              {
+                "name": "Lost Legion Wargaming 40k RTT",
+                "eventId": "scYs5PagdB5K",
+                "numberOfRounds": 3,
+                "eventDtcScore": "57.32"
+              },
+              {
+                "name": "Feast of Blades February 2026",
+                "eventId": "vIZ2MxcYRQC7",
+                "numberOfRounds": 3,
+                "eventDtcScore": "3.02"
+              },
+              {
+                "name": "Xterminatus before Xmas",
+                "eventId": "yj0Gx1XG48Ka",
+                "numberOfRounds": 3,
+                "eventDtcScore": "39.22"
+              }
+            ]
+          },
+          {
+            "name": "Orks",
+            "count": 2,
+            "score": 83.17,
+            "events": [
+              {
+                "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
+                "eventId": "v8uZ5pThBjTK",
+                "numberOfRounds": 5,
+                "eventDtcScore": "35.07"
+              },
+              {
+                "name": "[OE:S] Fall 2026",
+                "eventId": "wAZhCje3KOR1",
+                "numberOfRounds": 3,
+                "eventDtcScore": "48.10"
+              }
+            ]
+          },
+          {
+            "name": "Adeptus Astartes",
+            "count": 1,
+            "score": 19.69,
+            "events": [
+              {
+                "name": "RTT Lost Legion Wargaming",
+                "eventId": "kPOwWhFvzfyK",
+                "numberOfRounds": 3,
+                "eventDtcScore": "19.69"
+              }
+            ]
+          }
+        ],
+        "teams": [
+          {
+            "name": "Lost legion wargaming",
+            "count": 6
+          }
+        ],
+        "events": [
+          {
+            "name": "Lost Legion Wargaming 40k RTT",
+            "eventId": "scYs5PagdB5K",
+            "numberOfRounds": 3,
+            "eventDtcScore": "57.32",
+            "eventHobbyScore": "0.00",
+            "userId": "ycayO2BvU5",
+            "rank": 6,
+            "army": "Space Wolves",
+            "team": "Lost legion wargaming",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "[OE:S] Fall 2026",
+            "eventId": "wAZhCje3KOR1",
+            "numberOfRounds": 3,
+            "eventDtcScore": "48.10",
+            "eventHobbyScore": "0.00",
+            "userId": "ycayO2BvU5",
+            "rank": 15,
+            "army": "Orks",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Madness in the middle",
+            "eventId": "6xvgs87zYbPU",
+            "numberOfRounds": 4,
+            "eventDtcScore": "45.19",
+            "eventHobbyScore": "0.00",
+            "userId": "ycayO2BvU5",
+            "rank": 35,
+            "army": "Space Wolves",
+            "team": "Lost legion wargaming",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Xterminatus before Xmas",
+            "eventId": "yj0Gx1XG48Ka",
+            "numberOfRounds": 3,
+            "eventDtcScore": "39.22",
+            "eventHobbyScore": "0.00",
+            "userId": "ycayO2BvU5",
+            "rank": 12,
+            "army": "Space Wolves",
+            "team": "Lost legion wargaming",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
+            "eventId": "v8uZ5pThBjTK",
+            "numberOfRounds": 5,
+            "eventDtcScore": "35.07",
+            "eventHobbyScore": "0.00",
+            "userId": "ycayO2BvU5",
+            "rank": 45,
+            "army": "Orks",
+            "team": "Lost legion wargaming",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "RTT Lost Legion Wargaming",
+            "eventId": "kPOwWhFvzfyK",
+            "numberOfRounds": 3,
+            "eventDtcScore": "19.69",
+            "eventHobbyScore": "0.00",
+            "userId": "ycayO2BvU5",
+            "rank": 17,
+            "army": "Space Marines (Astartes)",
+            "team": "Lost legion wargaming",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Feast of Blades February 2026",
+            "eventId": "vIZ2MxcYRQC7",
+            "numberOfRounds": 3,
+            "eventDtcScore": "3.02",
+            "eventHobbyScore": "0.00",
+            "userId": "ycayO2BvU5",
+            "rank": 24,
+            "army": "Space Wolves",
+            "team": "Lost legion wargaming",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          }
+        ],
+        "numWins": 11,
+        "totalRank": 154,
+        "averageRank": "22.0",
+        "dtcScore": "247.61",
+        "hobbyScore": "0.00",
+        "rank": 29
+      },
+      {
+        "userId": "xETp9m3OZ7ya",
+        "name": "Luciano van der Oost",
+        "numEvents": 6,
+        "armies": [
+          {
+            "name": "Emperor's Children",
+            "count": 6,
+            "score": 246.72,
+            "events": [
+              {
+                "name": "Madness in the middle",
+                "eventId": "6xvgs87zYbPU",
+                "numberOfRounds": 4,
+                "eventDtcScore": "7.53"
+              },
+              {
+                "name": "Wardice RTT Delta",
+                "eventId": "LmYj1tq39SZs",
+                "numberOfRounds": 3,
+                "eventDtcScore": "39.22"
+              },
+              {
+                "name": "The Phoenix GT: End of Summer Showdown",
+                "eventId": "dxdECTvyLgQH",
+                "numberOfRounds": 5,
+                "eventDtcScore": "85.67"
+              },
+              {
+                "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
+                "eventId": "v8uZ5pThBjTK",
+                "numberOfRounds": 5,
+                "eventDtcScore": "24.00"
+              },
+              {
+                "name": "Xterminatus before Xmas",
+                "eventId": "yj0Gx1XG48Ka",
+                "numberOfRounds": 3,
+                "eventDtcScore": "42.23"
+              },
+              {
+                "name": "Dutch Masters Summer Slam",
+                "eventId": "zG6ksA3r0ILW",
+                "numberOfRounds": 6,
+                "eventDtcScore": "48.07"
+              }
+            ]
+          }
+        ],
+        "teams": [
+          {
+            "name": "Sector 070",
+            "count": 6
+          }
+        ],
+        "events": [
+          {
+            "name": "The Phoenix GT: End of Summer Showdown",
+            "eventId": "dxdECTvyLgQH",
+            "numberOfRounds": 5,
+            "eventDtcScore": "85.67",
+            "eventHobbyScore": "0.00",
+            "userId": "xETp9m3OZ7ya",
+            "rank": 21,
+            "army": "Emperor's Children",
+            "team": "Sector 070",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Dutch Masters Summer Slam",
+            "eventId": "zG6ksA3r0ILW",
+            "numberOfRounds": 6,
+            "eventDtcScore": "48.07",
+            "eventHobbyScore": "0.00",
+            "userId": "xETp9m3OZ7ya",
+            "rank": 15,
+            "army": "Emperor's Children",
+            "team": "Sector 070",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Xterminatus before Xmas",
+            "eventId": "yj0Gx1XG48Ka",
+            "numberOfRounds": 3,
+            "eventDtcScore": "42.23",
+            "eventHobbyScore": "0.00",
+            "userId": "xETp9m3OZ7ya",
+            "rank": 11,
+            "army": "Emperor's Children",
+            "team": "Sector 070",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Wardice RTT Delta",
+            "eventId": "LmYj1tq39SZs",
+            "numberOfRounds": 3,
+            "eventDtcScore": "39.22",
+            "eventHobbyScore": "0.00",
+            "userId": "xETp9m3OZ7ya",
+            "rank": 12,
+            "army": "Emperor's Children",
+            "team": "Sector 070",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
+            "eventId": "v8uZ5pThBjTK",
+            "numberOfRounds": 5,
+            "eventDtcScore": "24.00",
+            "eventHobbyScore": "0.00",
+            "userId": "xETp9m3OZ7ya",
+            "rank": 51,
+            "army": "Emperor's Children",
+            "team": "Sector 070",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Madness in the middle",
+            "eventId": "6xvgs87zYbPU",
+            "numberOfRounds": 4,
+            "eventDtcScore": "7.53",
+            "eventHobbyScore": "0.00",
+            "userId": "xETp9m3OZ7ya",
+            "rank": 60,
+            "army": "Emperor's Children",
+            "team": "Sector 070",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          }
+        ],
+        "numWins": 11.5,
+        "totalRank": 170,
+        "averageRank": "28.3",
+        "dtcScore": "246.72",
+        "hobbyScore": "0.00",
+        "rank": 30
       },
       {
         "userId": "X6LEWT1FD9",
@@ -4606,7 +5071,7 @@
         "averageRank": "10.8",
         "dtcScore": "245.75",
         "hobbyScore": "0.00",
-        "rank": 28
+        "rank": 31
       },
       {
         "userId": "oPYw7BAg15",
@@ -4794,7 +5259,7 @@
         "averageRank": "31.0",
         "dtcScore": "242.90",
         "hobbyScore": "0.00",
-        "rank": 29
+        "rank": 32
       },
       {
         "userId": "1MqrA0sGvi",
@@ -4905,7 +5370,7 @@
         "averageRank": "7.0",
         "dtcScore": "233.34",
         "hobbyScore": "0.00",
-        "rank": 30
+        "rank": 33
       },
       {
         "userId": "iruZ2z6CwIUF",
@@ -5054,7 +5519,7 @@
         "averageRank": "21.5",
         "dtcScore": "230.67",
         "hobbyScore": "1.00",
-        "rank": 31
+        "rank": 34
       },
       {
         "userId": "4UYF9M5N4J",
@@ -5158,7 +5623,7 @@
         "averageRank": "10.3",
         "dtcScore": "226.87",
         "hobbyScore": "0.00",
-        "rank": 32
+        "rank": 35
       },
       {
         "userId": "ePEddcE1nWbt",
@@ -5261,7 +5726,7 @@
         "averageRank": "21.8",
         "dtcScore": "224.89",
         "hobbyScore": "0.00",
-        "rank": 33
+        "rank": 36
       },
       {
         "userId": "C8SUIfF8Ar",
@@ -5372,7 +5837,7 @@
         "averageRank": "22.3",
         "dtcScore": "218.96",
         "hobbyScore": "1.00",
-        "rank": 34
+        "rank": 37
       },
       {
         "userId": "vCUvmVLvsl",
@@ -5502,7 +5967,7 @@
         "averageRank": "14.0",
         "dtcScore": "214.25",
         "hobbyScore": "0.00",
-        "rank": 35
+        "rank": 38
       },
       {
         "userId": "HvCXqti2yiAt",
@@ -5632,7 +6097,7 @@
         "averageRank": "29.0",
         "dtcScore": "211.75",
         "hobbyScore": "0.00",
-        "rank": 36
+        "rank": 39
       },
       {
         "userId": "AW84laYLqt",
@@ -5736,202 +6201,59 @@
         "averageRank": "15.3",
         "dtcScore": "210.74",
         "hobbyScore": "0.00",
-        "rank": 37
+        "rank": 40
       },
       {
-        "userId": "ycayO2BvU5",
-        "name": "Ynze H",
-        "numEvents": 6,
+        "userId": "ZoQONOoHjqCR",
+        "name": "Rob Dekker",
+        "numEvents": 7,
         "armies": [
           {
-            "name": "Space Wolves",
-            "count": 3,
-            "score": 105.53,
+            "name": "Drukhari",
+            "count": 7,
+            "score": 206.13,
             "events": [
               {
                 "name": "Madness in the middle",
                 "eventId": "6xvgs87zYbPU",
                 "numberOfRounds": 4,
-                "eventDtcScore": "45.19"
+                "eventDtcScore": "58.74"
               },
               {
-                "name": "Lost Legion Wargaming 40k RTT",
-                "eventId": "scYs5PagdB5K",
+                "name": "Bloodstorm.nl - Eye of Terror - 04-04-2026",
+                "eventId": "88OpQWEdwuFA",
                 "numberOfRounds": 3,
-                "eventDtcScore": "57.32"
-              },
-              {
-                "name": "Feast of Blades February 2026",
-                "eventId": "vIZ2MxcYRQC7",
-                "numberOfRounds": 3,
-                "eventDtcScore": "3.02"
-              }
-            ]
-          },
-          {
-            "name": "Orks",
-            "count": 2,
-            "score": 83.17,
-            "events": [
-              {
-                "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
-                "eventId": "v8uZ5pThBjTK",
-                "numberOfRounds": 5,
-                "eventDtcScore": "35.07"
-              },
-              {
-                "name": "[OE:S] Fall 2026",
-                "eventId": "wAZhCje3KOR1",
-                "numberOfRounds": 3,
-                "eventDtcScore": "48.10"
-              }
-            ]
-          },
-          {
-            "name": "Adeptus Astartes",
-            "count": 1,
-            "score": 19.69,
-            "events": [
-              {
-                "name": "RTT Lost Legion Wargaming",
-                "eventId": "kPOwWhFvzfyK",
-                "numberOfRounds": 3,
-                "eventDtcScore": "19.69"
-              }
-            ]
-          }
-        ],
-        "teams": [
-          {
-            "name": "Lost legion wargaming",
-            "count": 5
-          }
-        ],
-        "events": [
-          {
-            "name": "Lost Legion Wargaming 40k RTT",
-            "eventId": "scYs5PagdB5K",
-            "numberOfRounds": 3,
-            "eventDtcScore": "57.32",
-            "eventHobbyScore": "0.00",
-            "userId": "ycayO2BvU5",
-            "rank": 6,
-            "army": "Space Wolves",
-            "team": "Lost legion wargaming",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "[OE:S] Fall 2026",
-            "eventId": "wAZhCje3KOR1",
-            "numberOfRounds": 3,
-            "eventDtcScore": "48.10",
-            "eventHobbyScore": "0.00",
-            "userId": "ycayO2BvU5",
-            "rank": 15,
-            "army": "Orks",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "Madness in the middle",
-            "eventId": "6xvgs87zYbPU",
-            "numberOfRounds": 4,
-            "eventDtcScore": "45.19",
-            "eventHobbyScore": "0.00",
-            "userId": "ycayO2BvU5",
-            "rank": 35,
-            "army": "Space Wolves",
-            "team": "Lost legion wargaming",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
-            "eventId": "v8uZ5pThBjTK",
-            "numberOfRounds": 5,
-            "eventDtcScore": "35.07",
-            "eventHobbyScore": "0.00",
-            "userId": "ycayO2BvU5",
-            "rank": 45,
-            "army": "Orks",
-            "team": "Lost legion wargaming",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "RTT Lost Legion Wargaming",
-            "eventId": "kPOwWhFvzfyK",
-            "numberOfRounds": 3,
-            "eventDtcScore": "19.69",
-            "eventHobbyScore": "0.00",
-            "userId": "ycayO2BvU5",
-            "rank": 17,
-            "army": "Space Marines (Astartes)",
-            "team": "Lost legion wargaming",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "Feast of Blades February 2026",
-            "eventId": "vIZ2MxcYRQC7",
-            "numberOfRounds": 3,
-            "eventDtcScore": "3.02",
-            "eventHobbyScore": "0.00",
-            "userId": "ycayO2BvU5",
-            "rank": 24,
-            "army": "Space Wolves",
-            "team": "Lost legion wargaming",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          }
-        ],
-        "numWins": 9,
-        "totalRank": 142,
-        "averageRank": "23.7",
-        "dtcScore": "208.39",
-        "hobbyScore": "0.00",
-        "rank": 38
-      },
-      {
-        "userId": "xETp9m3OZ7ya",
-        "name": "Luciano van der Oost",
-        "numEvents": 5,
-        "armies": [
-          {
-            "name": "Emperor's Children",
-            "count": 5,
-            "score": 204.49,
-            "events": [
-              {
-                "name": "Madness in the middle",
-                "eventId": "6xvgs87zYbPU",
-                "numberOfRounds": 4,
-                "eventDtcScore": "7.53"
+                "eventDtcScore": "7.30"
               },
               {
                 "name": "Wardice RTT Delta",
                 "eventId": "LmYj1tq39SZs",
                 "numberOfRounds": 3,
-                "eventDtcScore": "39.22"
+                "eventDtcScore": "27.15"
               },
               {
                 "name": "The Phoenix GT: End of Summer Showdown",
                 "eventId": "dxdECTvyLgQH",
                 "numberOfRounds": 5,
-                "eventDtcScore": "85.67"
+                "eventDtcScore": "17.45"
+              },
+              {
+                "name": "Wardice RTT Charlie",
+                "eventId": "fcwLzvSN2f6e",
+                "numberOfRounds": 3,
+                "eventDtcScore": "3.60"
               },
               {
                 "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
                 "eventId": "v8uZ5pThBjTK",
                 "numberOfRounds": 5,
-                "eventDtcScore": "24.00"
+                "eventDtcScore": "40.61"
               },
               {
-                "name": "Dutch Masters Summer Slam",
-                "eventId": "zG6ksA3r0ILW",
-                "numberOfRounds": 6,
-                "eventDtcScore": "48.07"
+                "name": "Xterminatus before Xmas",
+                "eventId": "yj0Gx1XG48Ka",
+                "numberOfRounds": 3,
+                "eventDtcScore": "51.28"
               }
             ]
           }
@@ -5939,32 +6261,45 @@
         "teams": [
           {
             "name": "Sector 070",
-            "count": 5
+            "count": 7
           }
         ],
         "events": [
           {
-            "name": "The Phoenix GT: End of Summer Showdown",
-            "eventId": "dxdECTvyLgQH",
-            "numberOfRounds": 5,
-            "eventDtcScore": "85.67",
+            "name": "Madness in the middle",
+            "eventId": "6xvgs87zYbPU",
+            "numberOfRounds": 4,
+            "eventDtcScore": "58.74",
             "eventHobbyScore": "0.00",
-            "userId": "xETp9m3OZ7ya",
-            "rank": 21,
-            "army": "Emperor's Children",
+            "userId": "ZoQONOoHjqCR",
+            "rank": 26,
+            "army": "Drukhari",
             "team": "Sector 070",
             "usedForRankings": true,
             "usedForHobbyRankings": true
           },
           {
-            "name": "Dutch Masters Summer Slam",
-            "eventId": "zG6ksA3r0ILW",
-            "numberOfRounds": 6,
-            "eventDtcScore": "48.07",
+            "name": "Xterminatus before Xmas",
+            "eventId": "yj0Gx1XG48Ka",
+            "numberOfRounds": 3,
+            "eventDtcScore": "51.28",
             "eventHobbyScore": "0.00",
-            "userId": "xETp9m3OZ7ya",
-            "rank": 15,
-            "army": "Emperor's Children",
+            "userId": "ZoQONOoHjqCR",
+            "rank": 8,
+            "army": "Drukhari",
+            "team": "Sector 070",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
+            "eventId": "v8uZ5pThBjTK",
+            "numberOfRounds": 5,
+            "eventDtcScore": "40.61",
+            "eventHobbyScore": "0.00",
+            "userId": "ZoQONOoHjqCR",
+            "rank": 42,
+            "army": "Drukhari",
             "team": "Sector 070",
             "usedForRankings": true,
             "usedForHobbyRankings": true
@@ -5973,48 +6308,61 @@
             "name": "Wardice RTT Delta",
             "eventId": "LmYj1tq39SZs",
             "numberOfRounds": 3,
-            "eventDtcScore": "39.22",
+            "eventDtcScore": "27.15",
             "eventHobbyScore": "0.00",
-            "userId": "xETp9m3OZ7ya",
-            "rank": 12,
-            "army": "Emperor's Children",
+            "userId": "ZoQONOoHjqCR",
+            "rank": 16,
+            "army": "Drukhari",
             "team": "Sector 070",
             "usedForRankings": true,
             "usedForHobbyRankings": true
           },
           {
-            "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
-            "eventId": "v8uZ5pThBjTK",
+            "name": "The Phoenix GT: End of Summer Showdown",
+            "eventId": "dxdECTvyLgQH",
             "numberOfRounds": 5,
-            "eventDtcScore": "24.00",
+            "eventDtcScore": "17.45",
             "eventHobbyScore": "0.00",
-            "userId": "xETp9m3OZ7ya",
-            "rank": 51,
-            "army": "Emperor's Children",
+            "userId": "ZoQONOoHjqCR",
+            "rank": 64,
+            "army": "Drukhari",
             "team": "Sector 070",
             "usedForRankings": true,
             "usedForHobbyRankings": true
           },
           {
-            "name": "Madness in the middle",
-            "eventId": "6xvgs87zYbPU",
-            "numberOfRounds": 4,
-            "eventDtcScore": "7.53",
+            "name": "Bloodstorm.nl - Eye of Terror - 04-04-2026",
+            "eventId": "88OpQWEdwuFA",
+            "numberOfRounds": 3,
+            "eventDtcScore": "7.30",
             "eventHobbyScore": "0.00",
-            "userId": "xETp9m3OZ7ya",
-            "rank": 60,
-            "army": "Emperor's Children",
+            "userId": "ZoQONOoHjqCR",
+            "rank": 28,
+            "army": "Drukhari",
+            "team": "Sector 070",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Wardice RTT Charlie",
+            "eventId": "fcwLzvSN2f6e",
+            "numberOfRounds": 3,
+            "eventDtcScore": "3.60",
+            "eventHobbyScore": "0.00",
+            "userId": "ZoQONOoHjqCR",
+            "rank": 20,
+            "army": "Drukhari",
             "team": "Sector 070",
             "usedForRankings": true,
             "usedForHobbyRankings": true
           }
         ],
-        "numWins": 9.5,
-        "totalRank": 159,
-        "averageRank": "31.8",
-        "dtcScore": "204.49",
+        "numWins": 8,
+        "totalRank": 204,
+        "averageRank": "29.1",
+        "dtcScore": "206.13",
         "hobbyScore": "0.00",
-        "rank": 39
+        "rank": 41
       },
       {
         "userId": "uJ4B4cQMIthi",
@@ -6099,7 +6447,111 @@
         "averageRank": "2.3",
         "dtcScore": "203.93",
         "hobbyScore": "0.00",
-        "rank": 40
+        "rank": 42
+      },
+      {
+        "userId": "H8Y33Q194W",
+        "name": "Adam Jagich",
+        "numEvents": 4,
+        "armies": [
+          {
+            "name": "Astra Militarum",
+            "count": 4,
+            "score": 203.05,
+            "events": [
+              {
+                "name": "Madness in the middle",
+                "eventId": "6xvgs87zYbPU",
+                "numberOfRounds": 4,
+                "eventDtcScore": "93.39"
+              },
+              {
+                "name": "The Phoenix GT: End of Summer Showdown",
+                "eventId": "dxdECTvyLgQH",
+                "numberOfRounds": 5,
+                "eventDtcScore": "36.49"
+              },
+              {
+                "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
+                "eventId": "v8uZ5pThBjTK",
+                "numberOfRounds": 5,
+                "eventDtcScore": "70.15"
+              },
+              {
+                "name": "Xterminatus before Xmas",
+                "eventId": "yj0Gx1XG48Ka",
+                "numberOfRounds": 3,
+                "eventDtcScore": "3.02"
+              }
+            ]
+          }
+        ],
+        "teams": [
+          {
+            "name": "The Order",
+            "count": 4
+          }
+        ],
+        "events": [
+          {
+            "name": "Madness in the middle",
+            "eventId": "6xvgs87zYbPU",
+            "numberOfRounds": 4,
+            "eventDtcScore": "93.39",
+            "eventHobbyScore": "0.00",
+            "userId": "H8Y33Q194W",
+            "rank": 3,
+            "army": "Astra Militarum",
+            "team": "The Order",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
+            "eventId": "v8uZ5pThBjTK",
+            "numberOfRounds": 5,
+            "eventDtcScore": "70.15",
+            "eventHobbyScore": "0.00",
+            "userId": "H8Y33Q194W",
+            "rank": 26,
+            "army": "Astra Militarum",
+            "team": "The Order",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "The Phoenix GT: End of Summer Showdown",
+            "eventId": "dxdECTvyLgQH",
+            "numberOfRounds": 5,
+            "eventDtcScore": "36.49",
+            "eventHobbyScore": "0.00",
+            "userId": "H8Y33Q194W",
+            "rank": 52,
+            "army": "Astra Militarum",
+            "team": "The Order",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Xterminatus before Xmas",
+            "eventId": "yj0Gx1XG48Ka",
+            "numberOfRounds": 3,
+            "eventDtcScore": "3.02",
+            "eventHobbyScore": "0.00",
+            "userId": "H8Y33Q194W",
+            "rank": 24,
+            "army": "Astra Militarum",
+            "team": "The Order",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          }
+        ],
+        "numWins": 9,
+        "totalRank": 105,
+        "averageRank": "26.3",
+        "dtcScore": "203.05",
+        "hobbyScore": "0.00",
+        "rank": 43
       },
       {
         "userId": "1YBzQ7IxGR",
@@ -6241,203 +6693,7 @@
         "averageRank": "33.7",
         "dtcScore": "202.60",
         "hobbyScore": "0.00",
-        "rank": 41
-      },
-      {
-        "userId": "5U542FLB8K",
-        "name": "justin budding",
-        "numEvents": 4,
-        "armies": [
-          {
-            "name": "Imperial Knights",
-            "count": 3,
-            "score": 182.14,
-            "events": [
-              {
-                "name": "Wardice RTT Delta",
-                "eventId": "LmYj1tq39SZs",
-                "numberOfRounds": 3,
-                "eventDtcScore": "69.38"
-              },
-              {
-                "name": "The Phoenix GT: End of Summer Showdown",
-                "eventId": "dxdECTvyLgQH",
-                "numberOfRounds": 5,
-                "eventDtcScore": "98.36"
-              },
-              {
-                "name": "Wardice RTT Charlie",
-                "eventId": "fcwLzvSN2f6e",
-                "numberOfRounds": 3,
-                "eventDtcScore": "14.40"
-              }
-            ]
-          },
-          {
-            "name": "Chaos Space Marines",
-            "count": 1,
-            "score": 20.31,
-            "events": [
-              {
-                "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
-                "eventId": "v8uZ5pThBjTK",
-                "numberOfRounds": 5,
-                "eventDtcScore": "20.31"
-              }
-            ]
-          }
-        ],
-        "teams": [
-          {
-            "name": "De Tafelridder",
-            "count": 4
-          }
-        ],
-        "events": [
-          {
-            "name": "The Phoenix GT: End of Summer Showdown",
-            "eventId": "dxdECTvyLgQH",
-            "numberOfRounds": 5,
-            "eventDtcScore": "98.36",
-            "eventHobbyScore": "0.00",
-            "userId": "5U542FLB8K",
-            "rank": 13,
-            "army": "Imperial Knights",
-            "team": "De Tafelridder",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "Wardice RTT Delta",
-            "eventId": "LmYj1tq39SZs",
-            "numberOfRounds": 3,
-            "eventDtcScore": "69.38",
-            "eventHobbyScore": "0.00",
-            "userId": "5U542FLB8K",
-            "rank": 2,
-            "army": "Imperial Knights",
-            "team": "De Tafelridder",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
-            "eventId": "v8uZ5pThBjTK",
-            "numberOfRounds": 5,
-            "eventDtcScore": "20.31",
-            "eventHobbyScore": "0.00",
-            "userId": "5U542FLB8K",
-            "rank": 53,
-            "army": "Chaos Space Marines",
-            "team": "De Tafelridder",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "Wardice RTT Charlie",
-            "eventId": "fcwLzvSN2f6e",
-            "numberOfRounds": 3,
-            "eventDtcScore": "14.40",
-            "eventHobbyScore": "1.00",
-            "userId": "5U542FLB8K",
-            "rank": 17,
-            "army": "Imperial Knights",
-            "team": "De Tafelridder",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          }
-        ],
-        "numWins": 8.5,
-        "totalRank": 85,
-        "averageRank": "21.3",
-        "dtcScore": "202.45",
-        "hobbyScore": "1.00",
-        "rank": 42
-      },
-      {
-        "userId": "H8Y33Q194W",
-        "name": "Adam Jagich",
-        "numEvents": 3,
-        "armies": [
-          {
-            "name": "Astra Militarum",
-            "count": 3,
-            "score": 200.03,
-            "events": [
-              {
-                "name": "Madness in the middle",
-                "eventId": "6xvgs87zYbPU",
-                "numberOfRounds": 4,
-                "eventDtcScore": "93.39"
-              },
-              {
-                "name": "The Phoenix GT: End of Summer Showdown",
-                "eventId": "dxdECTvyLgQH",
-                "numberOfRounds": 5,
-                "eventDtcScore": "36.49"
-              },
-              {
-                "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
-                "eventId": "v8uZ5pThBjTK",
-                "numberOfRounds": 5,
-                "eventDtcScore": "70.15"
-              }
-            ]
-          }
-        ],
-        "teams": [
-          {
-            "name": "The Order",
-            "count": 3
-          }
-        ],
-        "events": [
-          {
-            "name": "Madness in the middle",
-            "eventId": "6xvgs87zYbPU",
-            "numberOfRounds": 4,
-            "eventDtcScore": "93.39",
-            "eventHobbyScore": "0.00",
-            "userId": "H8Y33Q194W",
-            "rank": 3,
-            "army": "Astra Militarum",
-            "team": "The Order",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
-            "eventId": "v8uZ5pThBjTK",
-            "numberOfRounds": 5,
-            "eventDtcScore": "70.15",
-            "eventHobbyScore": "0.00",
-            "userId": "H8Y33Q194W",
-            "rank": 26,
-            "army": "Astra Militarum",
-            "team": "The Order",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "The Phoenix GT: End of Summer Showdown",
-            "eventId": "dxdECTvyLgQH",
-            "numberOfRounds": 5,
-            "eventDtcScore": "36.49",
-            "eventHobbyScore": "0.00",
-            "userId": "H8Y33Q194W",
-            "rank": 52,
-            "army": "Astra Militarum",
-            "team": "The Order",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          }
-        ],
-        "numWins": 9,
-        "totalRank": 81,
-        "averageRank": "27.0",
-        "dtcScore": "200.03",
-        "hobbyScore": "0.00",
-        "rank": 43
+        "rank": 44
       },
       {
         "userId": "DgZcYyMrJDnd",
@@ -6528,7 +6784,7 @@
         "averageRank": "6.7",
         "dtcScore": "197.54",
         "hobbyScore": "0.00",
-        "rank": 44
+        "rank": 45
       },
       {
         "userId": "49mGOxqycs",
@@ -6639,7 +6895,7 @@
         "averageRank": "22.8",
         "dtcScore": "195.08",
         "hobbyScore": "3.00",
-        "rank": 45
+        "rank": 46
       },
       {
         "userId": "fOQUt2qkaz",
@@ -6731,7 +6987,7 @@
         "averageRank": "6.7",
         "dtcScore": "194.96",
         "hobbyScore": "0.00",
-        "rank": 46
+        "rank": 47
       },
       {
         "userId": "8H4TWK6ABJ",
@@ -6830,7 +7086,7 @@
         "averageRank": "12.7",
         "dtcScore": "194.93",
         "hobbyScore": "0.00",
-        "rank": 47
+        "rank": 48
       },
       {
         "userId": "Db1AWQwcg6",
@@ -6922,7 +7178,7 @@
         "averageRank": "11.7",
         "dtcScore": "194.30",
         "hobbyScore": "0.00",
-        "rank": 48
+        "rank": 49
       },
       {
         "userId": "N5EBDV4EXR",
@@ -7007,7 +7263,7 @@
         "averageRank": "12.7",
         "dtcScore": "191.00",
         "hobbyScore": "3.00",
-        "rank": 49
+        "rank": 50
       },
       {
         "userId": "DKVE6UYJPR",
@@ -7111,7 +7367,99 @@
         "averageRank": "13.0",
         "dtcScore": "189.09",
         "hobbyScore": "0.00",
-        "rank": 50
+        "rank": 51
+      },
+      {
+        "userId": "zRVqSNtEh2Ux",
+        "name": "Maarten Sitters",
+        "numEvents": 3,
+        "armies": [
+          {
+            "name": "Tyranids",
+            "count": 2,
+            "score": 125.11,
+            "events": [
+              {
+                "name": "Madness in the middle",
+                "eventId": "6xvgs87zYbPU",
+                "numberOfRounds": 4,
+                "eventDtcScore": "55.73"
+              },
+              {
+                "name": "Xterminatus before Xmas",
+                "eventId": "yj0Gx1XG48Ka",
+                "numberOfRounds": 3,
+                "eventDtcScore": "69.38"
+              }
+            ]
+          },
+          {
+            "name": "Adeptus Custodes",
+            "count": 1,
+            "score": 62.77,
+            "events": [
+              {
+                "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
+                "eventId": "v8uZ5pThBjTK",
+                "numberOfRounds": 5,
+                "eventDtcScore": "62.77"
+              }
+            ]
+          }
+        ],
+        "teams": [
+          {
+            "name": "Sector 070",
+            "count": 3
+          }
+        ],
+        "events": [
+          {
+            "name": "Xterminatus before Xmas",
+            "eventId": "yj0Gx1XG48Ka",
+            "numberOfRounds": 3,
+            "eventDtcScore": "69.38",
+            "eventHobbyScore": "0.00",
+            "userId": "zRVqSNtEh2Ux",
+            "rank": 2,
+            "army": "Tyranids",
+            "team": "Sector 070",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
+            "eventId": "v8uZ5pThBjTK",
+            "numberOfRounds": 5,
+            "eventDtcScore": "62.77",
+            "eventHobbyScore": "0.00",
+            "userId": "zRVqSNtEh2Ux",
+            "rank": 30,
+            "army": "Adeptus Custodes",
+            "team": "Sector 070",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Madness in the middle",
+            "eventId": "6xvgs87zYbPU",
+            "numberOfRounds": 4,
+            "eventDtcScore": "55.73",
+            "eventHobbyScore": "0.00",
+            "userId": "zRVqSNtEh2Ux",
+            "rank": 28,
+            "army": "Tyranids",
+            "team": "Sector 070",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          }
+        ],
+        "numWins": 8,
+        "totalRank": 60,
+        "averageRank": "20.0",
+        "dtcScore": "187.88",
+        "hobbyScore": "0.00",
+        "rank": 52
       },
       {
         "userId": "vqfBEl1otT",
@@ -7203,7 +7551,7 @@
         "averageRank": "8.7",
         "dtcScore": "186.90",
         "hobbyScore": "3.00",
-        "rank": 51
+        "rank": 53
       },
       {
         "userId": "130175QC7A",
@@ -7296,7 +7644,7 @@
         "averageRank": "22.3",
         "dtcScore": "186.76",
         "hobbyScore": "0.00",
-        "rank": 52
+        "rank": 54
       },
       {
         "userId": "U18LN2U8KL",
@@ -7388,7 +7736,7 @@
         "averageRank": "4.7",
         "dtcScore": "183.65",
         "hobbyScore": "0.00",
-        "rank": 53
+        "rank": 55
       },
       {
         "userId": "doASAKgaUX",
@@ -7454,7 +7802,7 @@
         "averageRank": "3.5",
         "dtcScore": "183.47",
         "hobbyScore": "0.00",
-        "rank": 54
+        "rank": 56
       },
       {
         "userId": "NYLcU6mpnw",
@@ -7553,7 +7901,7 @@
         "averageRank": "5.3",
         "dtcScore": "180.93",
         "hobbyScore": "0.00",
-        "rank": 55
+        "rank": 57
       },
       {
         "userId": "QLopEGzWuA",
@@ -7638,7 +7986,7 @@
         "averageRank": "14.7",
         "dtcScore": "180.33",
         "hobbyScore": "0.00",
-        "rank": 56
+        "rank": 58
       },
       {
         "userId": "Y75Q1CTNCW",
@@ -7749,7 +8097,7 @@
         "averageRank": "11.8",
         "dtcScore": "177.92",
         "hobbyScore": "1.00",
-        "rank": 57
+        "rank": 59
       },
       {
         "userId": "THLUWFDF7D",
@@ -7815,7 +8163,7 @@
         "averageRank": "19.0",
         "dtcScore": "173.73",
         "hobbyScore": "1.00",
-        "rank": 58
+        "rank": 60
       },
       {
         "userId": "4FUCUA3GN5",
@@ -7881,7 +8229,7 @@
         "averageRank": "4.0",
         "dtcScore": "171.96",
         "hobbyScore": "0.00",
-        "rank": 59
+        "rank": 61
       },
       {
         "userId": "FIvWHCGzmv",
@@ -8008,7 +8356,7 @@
         "averageRank": "18.4",
         "dtcScore": "171.52",
         "hobbyScore": "0.00",
-        "rank": 60
+        "rank": 62
       },
       {
         "userId": "Qf5qwD10ar",
@@ -8100,7 +8448,210 @@
         "averageRank": "13.7",
         "dtcScore": "167.51",
         "hobbyScore": "0.00",
-        "rank": 61
+        "rank": 63
+      },
+      {
+        "userId": "z3fjX7GSOXu7",
+        "name": "Julian Van der kleij",
+        "numEvents": 4,
+        "armies": [
+          {
+            "name": "T'au Empire",
+            "count": 3,
+            "score": 143.21,
+            "events": [
+              {
+                "name": "Madness in the middle",
+                "eventId": "6xvgs87zYbPU",
+                "numberOfRounds": 4,
+                "eventDtcScore": "61.76"
+              },
+              {
+                "name": "Wardice RTT Delta",
+                "eventId": "LmYj1tq39SZs",
+                "numberOfRounds": 3,
+                "eventDtcScore": "18.10"
+              },
+              {
+                "name": "Xterminatus before Xmas",
+                "eventId": "yj0Gx1XG48Ka",
+                "numberOfRounds": 3,
+                "eventDtcScore": "63.35"
+              }
+            ]
+          },
+          {
+            "name": "Dark Angels",
+            "count": 1,
+            "score": 24.04,
+            "events": [
+              {
+                "name": "Dutch Masters Summer Slam",
+                "eventId": "zG6ksA3r0ILW",
+                "numberOfRounds": 6,
+                "eventDtcScore": "24.04"
+              }
+            ]
+          }
+        ],
+        "teams": [
+          {
+            "name": "Sector 070",
+            "count": 4
+          }
+        ],
+        "events": [
+          {
+            "name": "Xterminatus before Xmas",
+            "eventId": "yj0Gx1XG48Ka",
+            "numberOfRounds": 3,
+            "eventDtcScore": "63.35",
+            "eventHobbyScore": "0.00",
+            "userId": "z3fjX7GSOXu7",
+            "rank": 4,
+            "army": "T'au Empire",
+            "team": "Sector 070",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Madness in the middle",
+            "eventId": "6xvgs87zYbPU",
+            "numberOfRounds": 4,
+            "eventDtcScore": "61.76",
+            "eventHobbyScore": "0.00",
+            "userId": "z3fjX7GSOXu7",
+            "rank": 24,
+            "army": "T'au Empire",
+            "team": "Sector 070",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Dutch Masters Summer Slam",
+            "eventId": "zG6ksA3r0ILW",
+            "numberOfRounds": 6,
+            "eventDtcScore": "24.04",
+            "eventHobbyScore": "0.00",
+            "userId": "z3fjX7GSOXu7",
+            "rank": 19,
+            "army": "Dark Angels",
+            "team": "Sector 070",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Wardice RTT Delta",
+            "eventId": "LmYj1tq39SZs",
+            "numberOfRounds": 3,
+            "eventDtcScore": "18.10",
+            "eventHobbyScore": "0.00",
+            "userId": "z3fjX7GSOXu7",
+            "rank": 19,
+            "army": "T'au Empire",
+            "team": "Sector 070",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          }
+        ],
+        "numWins": 6,
+        "totalRank": 66,
+        "averageRank": "16.5",
+        "dtcScore": "167.25",
+        "hobbyScore": "0.00",
+        "rank": 64
+      },
+      {
+        "userId": "GEO8V7cAbw",
+        "name": "Yaro Shelomov",
+        "numEvents": 3,
+        "armies": [
+          {
+            "name": "T'au Empire",
+            "count": 2,
+            "score": 108.6,
+            "events": [
+              {
+                "name": "Wardice RTT Delta",
+                "eventId": "LmYj1tq39SZs",
+                "numberOfRounds": 3,
+                "eventDtcScore": "63.35"
+              },
+              {
+                "name": "Xterminatus before Xmas",
+                "eventId": "yj0Gx1XG48Ka",
+                "numberOfRounds": 3,
+                "eventDtcScore": "45.25"
+              }
+            ]
+          },
+          {
+            "name": "World Eaters",
+            "count": 1,
+            "score": 53.53,
+            "events": [
+              {
+                "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
+                "eventId": "v8uZ5pThBjTK",
+                "numberOfRounds": 5,
+                "eventDtcScore": "53.53"
+              }
+            ]
+          }
+        ],
+        "teams": [
+          {
+            "name": "De Tafelridder",
+            "count": 3
+          }
+        ],
+        "events": [
+          {
+            "name": "Wardice RTT Delta",
+            "eventId": "LmYj1tq39SZs",
+            "numberOfRounds": 3,
+            "eventDtcScore": "63.35",
+            "eventHobbyScore": "0.00",
+            "userId": "GEO8V7cAbw",
+            "rank": 4,
+            "army": "T'au Empire",
+            "team": "De Tafelridder",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
+            "eventId": "v8uZ5pThBjTK",
+            "numberOfRounds": 5,
+            "eventDtcScore": "53.53",
+            "eventHobbyScore": "1.00",
+            "userId": "GEO8V7cAbw",
+            "rank": 35,
+            "army": "World Eaters",
+            "team": "De Tafelridder",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Xterminatus before Xmas",
+            "eventId": "yj0Gx1XG48Ka",
+            "numberOfRounds": 3,
+            "eventDtcScore": "45.25",
+            "eventHobbyScore": "0.00",
+            "userId": "GEO8V7cAbw",
+            "rank": 10,
+            "army": "T'au Empire",
+            "team": "De Tafelridder",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          }
+        ],
+        "numWins": 6.5,
+        "totalRank": 49,
+        "averageRank": "16.3",
+        "dtcScore": "162.13",
+        "hobbyScore": "1.00",
+        "rank": 65
       },
       {
         "userId": "T9MWUD5W51",
@@ -8204,7 +8755,7 @@
         "averageRank": "18.0",
         "dtcScore": "160.91",
         "hobbyScore": "0.00",
-        "rank": 62
+        "rank": 66
       },
       {
         "userId": "4PAUSb3Quz",
@@ -8289,7 +8840,7 @@
         "averageRank": "18.7",
         "dtcScore": "155.58",
         "hobbyScore": "0.00",
-        "rank": 63
+        "rank": 67
       },
       {
         "userId": "EFGlcAOVfc",
@@ -8400,149 +8951,7 @@
         "averageRank": "19.8",
         "dtcScore": "155.39",
         "hobbyScore": "0.00",
-        "rank": 64
-      },
-      {
-        "userId": "ZoQONOoHjqCR",
-        "name": "Rob Dekker",
-        "numEvents": 6,
-        "armies": [
-          {
-            "name": "Drukhari",
-            "count": 6,
-            "score": 154.85,
-            "events": [
-              {
-                "name": "Madness in the middle",
-                "eventId": "6xvgs87zYbPU",
-                "numberOfRounds": 4,
-                "eventDtcScore": "58.74"
-              },
-              {
-                "name": "Bloodstorm.nl - Eye of Terror - 04-04-2026",
-                "eventId": "88OpQWEdwuFA",
-                "numberOfRounds": 3,
-                "eventDtcScore": "7.30"
-              },
-              {
-                "name": "Wardice RTT Delta",
-                "eventId": "LmYj1tq39SZs",
-                "numberOfRounds": 3,
-                "eventDtcScore": "27.15"
-              },
-              {
-                "name": "The Phoenix GT: End of Summer Showdown",
-                "eventId": "dxdECTvyLgQH",
-                "numberOfRounds": 5,
-                "eventDtcScore": "17.45"
-              },
-              {
-                "name": "Wardice RTT Charlie",
-                "eventId": "fcwLzvSN2f6e",
-                "numberOfRounds": 3,
-                "eventDtcScore": "3.60"
-              },
-              {
-                "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
-                "eventId": "v8uZ5pThBjTK",
-                "numberOfRounds": 5,
-                "eventDtcScore": "40.61"
-              }
-            ]
-          }
-        ],
-        "teams": [
-          {
-            "name": "Sector 070",
-            "count": 6
-          }
-        ],
-        "events": [
-          {
-            "name": "Madness in the middle",
-            "eventId": "6xvgs87zYbPU",
-            "numberOfRounds": 4,
-            "eventDtcScore": "58.74",
-            "eventHobbyScore": "0.00",
-            "userId": "ZoQONOoHjqCR",
-            "rank": 26,
-            "army": "Drukhari",
-            "team": "Sector 070",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
-            "eventId": "v8uZ5pThBjTK",
-            "numberOfRounds": 5,
-            "eventDtcScore": "40.61",
-            "eventHobbyScore": "0.00",
-            "userId": "ZoQONOoHjqCR",
-            "rank": 42,
-            "army": "Drukhari",
-            "team": "Sector 070",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "Wardice RTT Delta",
-            "eventId": "LmYj1tq39SZs",
-            "numberOfRounds": 3,
-            "eventDtcScore": "27.15",
-            "eventHobbyScore": "0.00",
-            "userId": "ZoQONOoHjqCR",
-            "rank": 16,
-            "army": "Drukhari",
-            "team": "Sector 070",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "The Phoenix GT: End of Summer Showdown",
-            "eventId": "dxdECTvyLgQH",
-            "numberOfRounds": 5,
-            "eventDtcScore": "17.45",
-            "eventHobbyScore": "0.00",
-            "userId": "ZoQONOoHjqCR",
-            "rank": 64,
-            "army": "Drukhari",
-            "team": "Sector 070",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "Bloodstorm.nl - Eye of Terror - 04-04-2026",
-            "eventId": "88OpQWEdwuFA",
-            "numberOfRounds": 3,
-            "eventDtcScore": "7.30",
-            "eventHobbyScore": "0.00",
-            "userId": "ZoQONOoHjqCR",
-            "rank": 28,
-            "army": "Drukhari",
-            "team": "Sector 070",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "Wardice RTT Charlie",
-            "eventId": "fcwLzvSN2f6e",
-            "numberOfRounds": 3,
-            "eventDtcScore": "3.60",
-            "eventHobbyScore": "0.00",
-            "userId": "ZoQONOoHjqCR",
-            "rank": 20,
-            "army": "Drukhari",
-            "team": "Sector 070",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          }
-        ],
-        "numWins": 6,
-        "totalRank": 196,
-        "averageRank": "32.7",
-        "dtcScore": "154.85",
-        "hobbyScore": "0.00",
-        "rank": 65
+        "rank": 68
       },
       {
         "userId": "LMks8noh2u",
@@ -8638,7 +9047,7 @@
         "averageRank": "13.0",
         "dtcScore": "148.57",
         "hobbyScore": "0.00",
-        "rank": 66
+        "rank": 69
       },
       {
         "userId": "N1smktFBZpl4",
@@ -8704,7 +9113,7 @@
         "averageRank": "9.0",
         "dtcScore": "144.24",
         "hobbyScore": "0.00",
-        "rank": 67
+        "rank": 70
       },
       {
         "userId": "4AGGGY8HE1",
@@ -8795,7 +9204,7 @@
         "averageRank": "13.0",
         "dtcScore": "139.98",
         "hobbyScore": "0.00",
-        "rank": 68
+        "rank": 71
       },
       {
         "userId": "HiGJBbpMGm",
@@ -8872,7 +9281,7 @@
         "averageRank": "29.5",
         "dtcScore": "136.00",
         "hobbyScore": "0.00",
-        "rank": 69
+        "rank": 72
       },
       {
         "userId": "7W945WFPKN",
@@ -8945,7 +9354,7 @@
         "averageRank": "4.5",
         "dtcScore": "135.05",
         "hobbyScore": "0.00",
-        "rank": 70
+        "rank": 73
       },
       {
         "userId": "GD6Y8KEL1W",
@@ -9018,7 +9427,73 @@
         "averageRank": "30.5",
         "dtcScore": "133.35",
         "hobbyScore": "0.00",
-        "rank": 71
+        "rank": 74
+      },
+      {
+        "userId": "CT9MTXB661",
+        "name": "Sam Williams",
+        "numEvents": 2,
+        "armies": [
+          {
+            "name": "Aeldari",
+            "count": 2,
+            "score": 129.64,
+            "events": [
+              {
+                "name": "Bloodstorm.nl - Eye of Terror - 04-04-2026",
+                "eventId": "88OpQWEdwuFA",
+                "numberOfRounds": 3,
+                "eventDtcScore": "63.27"
+              },
+              {
+                "name": "Xterminatus before Xmas",
+                "eventId": "yj0Gx1XG48Ka",
+                "numberOfRounds": 3,
+                "eventDtcScore": "66.37"
+              }
+            ]
+          }
+        ],
+        "teams": [
+          {
+            "name": "The Order",
+            "count": 2
+          }
+        ],
+        "events": [
+          {
+            "name": "Xterminatus before Xmas",
+            "eventId": "yj0Gx1XG48Ka",
+            "numberOfRounds": 3,
+            "eventDtcScore": "66.37",
+            "eventHobbyScore": "0.00",
+            "userId": "CT9MTXB661",
+            "rank": 3,
+            "army": "Aeldari",
+            "team": "The Order",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Bloodstorm.nl - Eye of Terror - 04-04-2026",
+            "eventId": "88OpQWEdwuFA",
+            "numberOfRounds": 3,
+            "eventDtcScore": "63.27",
+            "eventHobbyScore": "0.00",
+            "userId": "CT9MTXB661",
+            "rank": 5,
+            "army": "Aeldari",
+            "team": "The Order",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          }
+        ],
+        "numWins": 5,
+        "totalRank": 8,
+        "averageRank": "4.0",
+        "dtcScore": "129.64",
+        "hobbyScore": "0.00",
+        "rank": 75
       },
       {
         "userId": "5H0KJX3TLC",
@@ -9127,7 +9602,7 @@
         "averageRank": "19.8",
         "dtcScore": "127.56",
         "hobbyScore": "0.00",
-        "rank": 72
+        "rank": 76
       },
       {
         "userId": "aQ6yS4eAiy",
@@ -9231,7 +9706,7 @@
         "averageRank": "28.0",
         "dtcScore": "126.88",
         "hobbyScore": "0.00",
-        "rank": 73
+        "rank": 77
       },
       {
         "userId": "DP5X65B26U",
@@ -9316,7 +9791,7 @@
         "averageRank": "13.0",
         "dtcScore": "124.09",
         "hobbyScore": "0.00",
-        "rank": 74
+        "rank": 78
       },
       {
         "userId": "JDG8B8A1RU",
@@ -9382,7 +9857,7 @@
         "averageRank": "18.0",
         "dtcScore": "121.36",
         "hobbyScore": "0.00",
-        "rank": 75
+        "rank": 79
       },
       {
         "userId": "LP8QYC9584",
@@ -9455,7 +9930,7 @@
         "averageRank": "14.0",
         "dtcScore": "120.82",
         "hobbyScore": "0.00",
-        "rank": 76
+        "rank": 80
       },
       {
         "userId": "0017MMPQC1",
@@ -9603,7 +10078,7 @@
         "averageRank": "28.7",
         "dtcScore": "120.23",
         "hobbyScore": "0.00",
-        "rank": 77
+        "rank": 81
       },
       {
         "userId": "taF4FcGA4u",
@@ -9686,80 +10161,7 @@
         "averageRank": "12.3",
         "dtcScore": "120.10",
         "hobbyScore": "0.00",
-        "rank": 78
-      },
-      {
-        "userId": "zRVqSNtEh2Ux",
-        "name": "Maarten Sitters",
-        "numEvents": 2,
-        "armies": [
-          {
-            "name": "Tyranids",
-            "count": 1,
-            "score": 55.73,
-            "events": [
-              {
-                "name": "Madness in the middle",
-                "eventId": "6xvgs87zYbPU",
-                "numberOfRounds": 4,
-                "eventDtcScore": "55.73"
-              }
-            ]
-          },
-          {
-            "name": "Adeptus Custodes",
-            "count": 1,
-            "score": 62.77,
-            "events": [
-              {
-                "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
-                "eventId": "v8uZ5pThBjTK",
-                "numberOfRounds": 5,
-                "eventDtcScore": "62.77"
-              }
-            ]
-          }
-        ],
-        "teams": [
-          {
-            "name": "Sector 070",
-            "count": 2
-          }
-        ],
-        "events": [
-          {
-            "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
-            "eventId": "v8uZ5pThBjTK",
-            "numberOfRounds": 5,
-            "eventDtcScore": "62.77",
-            "eventHobbyScore": "0.00",
-            "userId": "zRVqSNtEh2Ux",
-            "rank": 30,
-            "army": "Adeptus Custodes",
-            "team": "Sector 070",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "Madness in the middle",
-            "eventId": "6xvgs87zYbPU",
-            "numberOfRounds": 4,
-            "eventDtcScore": "55.73",
-            "eventHobbyScore": "0.00",
-            "userId": "zRVqSNtEh2Ux",
-            "rank": 28,
-            "army": "Tyranids",
-            "team": "Sector 070",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          }
-        ],
-        "numWins": 5,
-        "totalRank": 58,
-        "averageRank": "29.0",
-        "dtcScore": "118.50",
-        "hobbyScore": "0.00",
-        "rank": 79
+        "rank": 82
       },
       {
         "userId": "qMHEyRqDHV",
@@ -9832,7 +10234,7 @@
         "averageRank": "9.0",
         "dtcScore": "118.40",
         "hobbyScore": "0.00",
-        "rank": 80
+        "rank": 83
       },
       {
         "userId": "WR8A54KX63",
@@ -9917,7 +10319,7 @@
         "averageRank": "16.3",
         "dtcScore": "117.82",
         "hobbyScore": "0.00",
-        "rank": 81
+        "rank": 84
       },
       {
         "userId": "SBFtCy8keB",
@@ -9964,7 +10366,7 @@
         "averageRank": 1,
         "dtcScore": "117.40",
         "hobbyScore": "0.00",
-        "rank": 82
+        "rank": 85
       },
       {
         "userId": "TTHLvVdjoj",
@@ -10056,80 +10458,7 @@
         "averageRank": "20.7",
         "dtcScore": "117.16",
         "hobbyScore": "0.00",
-        "rank": 83
-      },
-      {
-        "userId": "GEO8V7cAbw",
-        "name": "Yaro Shelomov",
-        "numEvents": 2,
-        "armies": [
-          {
-            "name": "T'au Empire",
-            "count": 1,
-            "score": 63.35,
-            "events": [
-              {
-                "name": "Wardice RTT Delta",
-                "eventId": "LmYj1tq39SZs",
-                "numberOfRounds": 3,
-                "eventDtcScore": "63.35"
-              }
-            ]
-          },
-          {
-            "name": "World Eaters",
-            "count": 1,
-            "score": 53.53,
-            "events": [
-              {
-                "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
-                "eventId": "v8uZ5pThBjTK",
-                "numberOfRounds": 5,
-                "eventDtcScore": "53.53"
-              }
-            ]
-          }
-        ],
-        "teams": [
-          {
-            "name": "De Tafelridder",
-            "count": 2
-          }
-        ],
-        "events": [
-          {
-            "name": "Wardice RTT Delta",
-            "eventId": "LmYj1tq39SZs",
-            "numberOfRounds": 3,
-            "eventDtcScore": "63.35",
-            "eventHobbyScore": "0.00",
-            "userId": "GEO8V7cAbw",
-            "rank": 4,
-            "army": "T'au Empire",
-            "team": "De Tafelridder",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
-            "eventId": "v8uZ5pThBjTK",
-            "numberOfRounds": 5,
-            "eventDtcScore": "53.53",
-            "eventHobbyScore": "1.00",
-            "userId": "GEO8V7cAbw",
-            "rank": 35,
-            "army": "World Eaters",
-            "team": "De Tafelridder",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          }
-        ],
-        "numWins": 4.5,
-        "totalRank": 39,
-        "averageRank": "19.5",
-        "dtcScore": "116.88",
-        "hobbyScore": "1.00",
-        "rank": 84
+        "rank": 86
       },
       {
         "userId": "K5MAVVEHKN",
@@ -10240,7 +10569,7 @@
         "averageRank": "27.0",
         "dtcScore": "116.54",
         "hobbyScore": "0.00",
-        "rank": 85
+        "rank": 87
       },
       {
         "userId": "GLD52F7LC5",
@@ -10339,7 +10668,7 @@
         "averageRank": "23.3",
         "dtcScore": "114.98",
         "hobbyScore": "0.00",
-        "rank": 86
+        "rank": 88
       },
       {
         "userId": "HUEBZN6I1M",
@@ -10416,7 +10745,7 @@
         "averageRank": "17.0",
         "dtcScore": "114.28",
         "hobbyScore": "0.00",
-        "rank": 87
+        "rank": 89
       },
       {
         "userId": "ZLXXMQQ1ZAyf",
@@ -10463,7 +10792,7 @@
         "averageRank": 3,
         "dtcScore": "114.23",
         "hobbyScore": "0.00",
-        "rank": 88
+        "rank": 90
       },
       {
         "userId": "IaodDBRsVbfP",
@@ -10574,7 +10903,7 @@
         "averageRank": "14.3",
         "dtcScore": "111.09",
         "hobbyScore": "0.00",
-        "rank": 89
+        "rank": 91
       },
       {
         "userId": "YRn9TWSVMyyr",
@@ -10647,7 +10976,7 @@
         "averageRank": "19.5",
         "dtcScore": "110.20",
         "hobbyScore": "0.00",
-        "rank": 90
+        "rank": 92
       },
       {
         "userId": "sdjXWgUjur",
@@ -10717,7 +11046,7 @@
         "averageRank": "17.0",
         "dtcScore": "108.18",
         "hobbyScore": "0.00",
-        "rank": 91
+        "rank": 93
       },
       {
         "userId": "XQJT0K78EQ",
@@ -10802,7 +11131,7 @@
         "averageRank": "16.7",
         "dtcScore": "106.21",
         "hobbyScore": "0.00",
-        "rank": 92
+        "rank": 94
       },
       {
         "userId": "jYosVyxqo69s",
@@ -10868,7 +11197,7 @@
         "averageRank": "36.0",
         "dtcScore": "105.96",
         "hobbyScore": "0.00",
-        "rank": 93
+        "rank": 95
       },
       {
         "userId": "D82YxsnAC8",
@@ -10915,7 +11244,7 @@
         "averageRank": 9,
         "dtcScore": "104.71",
         "hobbyScore": "0.00",
-        "rank": 94
+        "rank": 96
       },
       {
         "userId": "qhGBzx4W2Wk9",
@@ -11056,99 +11385,7 @@
         "averageRank": "37.2",
         "dtcScore": "104.19",
         "hobbyScore": "0.00",
-        "rank": 95
-      },
-      {
-        "userId": "z3fjX7GSOXu7",
-        "name": "Julian Van der kleij",
-        "numEvents": 3,
-        "armies": [
-          {
-            "name": "T'au Empire",
-            "count": 2,
-            "score": 79.86,
-            "events": [
-              {
-                "name": "Madness in the middle",
-                "eventId": "6xvgs87zYbPU",
-                "numberOfRounds": 4,
-                "eventDtcScore": "61.76"
-              },
-              {
-                "name": "Wardice RTT Delta",
-                "eventId": "LmYj1tq39SZs",
-                "numberOfRounds": 3,
-                "eventDtcScore": "18.10"
-              }
-            ]
-          },
-          {
-            "name": "Dark Angels",
-            "count": 1,
-            "score": 24.04,
-            "events": [
-              {
-                "name": "Dutch Masters Summer Slam",
-                "eventId": "zG6ksA3r0ILW",
-                "numberOfRounds": 6,
-                "eventDtcScore": "24.04"
-              }
-            ]
-          }
-        ],
-        "teams": [
-          {
-            "name": "Sector 070",
-            "count": 3
-          }
-        ],
-        "events": [
-          {
-            "name": "Madness in the middle",
-            "eventId": "6xvgs87zYbPU",
-            "numberOfRounds": 4,
-            "eventDtcScore": "61.76",
-            "eventHobbyScore": "0.00",
-            "userId": "z3fjX7GSOXu7",
-            "rank": 24,
-            "army": "T'au Empire",
-            "team": "Sector 070",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "Dutch Masters Summer Slam",
-            "eventId": "zG6ksA3r0ILW",
-            "numberOfRounds": 6,
-            "eventDtcScore": "24.04",
-            "eventHobbyScore": "0.00",
-            "userId": "z3fjX7GSOXu7",
-            "rank": 19,
-            "army": "Dark Angels",
-            "team": "Sector 070",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "Wardice RTT Delta",
-            "eventId": "LmYj1tq39SZs",
-            "numberOfRounds": 3,
-            "eventDtcScore": "18.10",
-            "eventHobbyScore": "0.00",
-            "userId": "z3fjX7GSOXu7",
-            "rank": 19,
-            "army": "T'au Empire",
-            "team": "Sector 070",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          }
-        ],
-        "numWins": 4,
-        "totalRank": 62,
-        "averageRank": "20.7",
-        "dtcScore": "103.90",
-        "hobbyScore": "0.00",
-        "rank": 96
+        "rank": 97
       },
       {
         "userId": "8P1UT3FAYG",
@@ -11214,7 +11451,7 @@
         "averageRank": "28.0",
         "dtcScore": "103.62",
         "hobbyScore": "0.00",
-        "rank": 97
+        "rank": 98
       },
       {
         "userId": "gIWAfvx1PgRX",
@@ -11306,7 +11543,7 @@
         "averageRank": "18.0",
         "dtcScore": "102.48",
         "hobbyScore": "0.00",
-        "rank": 98
+        "rank": 99
       },
       {
         "userId": "MTT5A81BT9",
@@ -11353,7 +11590,7 @@
         "averageRank": 11,
         "dtcScore": "97.84",
         "hobbyScore": "0.00",
-        "rank": 99
+        "rank": 100
       },
       {
         "userId": "22WHE2VNLG",
@@ -11419,7 +11656,7 @@
         "averageRank": "25.5",
         "dtcScore": "92.58",
         "hobbyScore": "4.00",
-        "rank": 100
+        "rank": 101
       },
       {
         "userId": "2BPXVXRWUN",
@@ -11492,7 +11729,139 @@
         "averageRank": "40.0",
         "dtcScore": "92.14",
         "hobbyScore": "0.00",
-        "rank": 101
+        "rank": 102
+      },
+      {
+        "userId": "6r6ZWJPqHY",
+        "name": "jordie necron",
+        "numEvents": 2,
+        "armies": [
+          {
+            "name": "Necrons",
+            "count": 2,
+            "score": 91.91,
+            "events": [
+              {
+                "name": "Madness in the middle",
+                "eventId": "6xvgs87zYbPU",
+                "numberOfRounds": 4,
+                "eventDtcScore": "67.78"
+              },
+              {
+                "name": "Xterminatus before Xmas",
+                "eventId": "yj0Gx1XG48Ka",
+                "numberOfRounds": 3,
+                "eventDtcScore": "24.13"
+              }
+            ]
+          }
+        ],
+        "teams": [
+          {
+            "name": "Sector 070",
+            "count": 2
+          }
+        ],
+        "events": [
+          {
+            "name": "Madness in the middle",
+            "eventId": "6xvgs87zYbPU",
+            "numberOfRounds": 4,
+            "eventDtcScore": "67.78",
+            "eventHobbyScore": "0.00",
+            "userId": "6r6ZWJPqHY",
+            "rank": 20,
+            "army": "Necrons",
+            "team": "Sector 070",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Xterminatus before Xmas",
+            "eventId": "yj0Gx1XG48Ka",
+            "numberOfRounds": 3,
+            "eventDtcScore": "24.13",
+            "eventHobbyScore": "0.00",
+            "userId": "6r6ZWJPqHY",
+            "rank": 17,
+            "army": "Necrons",
+            "team": "Sector 070",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          }
+        ],
+        "numWins": 3,
+        "totalRank": 37,
+        "averageRank": "18.5",
+        "dtcScore": "91.91",
+        "hobbyScore": "0.00",
+        "rank": 103
+      },
+      {
+        "userId": "qHo7PZt9EKFb",
+        "name": "Laurens Brakel",
+        "numEvents": 2,
+        "armies": [
+          {
+            "name": "Adeptus Astartes",
+            "count": 2,
+            "score": 90.46,
+            "events": [
+              {
+                "name": "Madness in the middle",
+                "eventId": "6xvgs87zYbPU",
+                "numberOfRounds": 4,
+                "eventDtcScore": "33.14"
+              },
+              {
+                "name": "Xterminatus before Xmas",
+                "eventId": "yj0Gx1XG48Ka",
+                "numberOfRounds": 3,
+                "eventDtcScore": "57.32"
+              }
+            ]
+          }
+        ],
+        "teams": [
+          {
+            "name": "Mannen van het wapen",
+            "count": 2
+          }
+        ],
+        "events": [
+          {
+            "name": "Xterminatus before Xmas",
+            "eventId": "yj0Gx1XG48Ka",
+            "numberOfRounds": 3,
+            "eventDtcScore": "57.32",
+            "eventHobbyScore": "0.00",
+            "userId": "qHo7PZt9EKFb",
+            "rank": 6,
+            "army": "Space Marines (Astartes)",
+            "team": "Mannen van het wapen",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Madness in the middle",
+            "eventId": "6xvgs87zYbPU",
+            "numberOfRounds": 4,
+            "eventDtcScore": "33.14",
+            "eventHobbyScore": "0.00",
+            "userId": "qHo7PZt9EKFb",
+            "rank": 43,
+            "army": "Adeptus Astartes",
+            "team": "Mannen van het wapen",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          }
+        ],
+        "numWins": 3,
+        "totalRank": 49,
+        "averageRank": "24.5",
+        "dtcScore": "90.46",
+        "hobbyScore": "0.00",
+        "rank": 104
       },
       {
         "userId": "rbcFK8QAyz",
@@ -11565,7 +11934,7 @@
         "averageRank": "9.5",
         "dtcScore": "90.40",
         "hobbyScore": "0.00",
-        "rank": 102
+        "rank": 105
       },
       {
         "userId": "ZIMEvPWquB",
@@ -11631,7 +12000,7 @@
         "averageRank": "12.5",
         "dtcScore": "90.03",
         "hobbyScore": "0.00",
-        "rank": 103
+        "rank": 106
       },
       {
         "userId": "6BCE6qOwBCzK",
@@ -11696,7 +12065,7 @@
         "averageRank": "31.5",
         "dtcScore": "89.35",
         "hobbyScore": "0.00",
-        "rank": 104
+        "rank": 107
       },
       {
         "userId": "tOEZmhghK7a6",
@@ -11780,7 +12149,7 @@
         "averageRank": "17.3",
         "dtcScore": "88.26",
         "hobbyScore": "0.00",
-        "rank": 105
+        "rank": 108
       },
       {
         "userId": "6kjWY1FwIs04",
@@ -11846,7 +12215,7 @@
         "averageRank": "8.5",
         "dtcScore": "86.31",
         "hobbyScore": "0.00",
-        "rank": 106
+        "rank": 109
       },
       {
         "userId": "O1DJGS7rVZM1",
@@ -11912,7 +12281,7 @@
         "averageRank": "42.5",
         "dtcScore": "85.02",
         "hobbyScore": "0.00",
-        "rank": 107
+        "rank": 110
       },
       {
         "userId": "4E49XU78GH",
@@ -11978,7 +12347,7 @@
         "averageRank": "7.5",
         "dtcScore": "85.02",
         "hobbyScore": "0.00",
-        "rank": 108
+        "rank": 111
       },
       {
         "userId": "YYMJA4J4KG",
@@ -12081,7 +12450,7 @@
         "averageRank": "17.0",
         "dtcScore": "84.87",
         "hobbyScore": "0.00",
-        "rank": 109
+        "rank": 112
       },
       {
         "userId": "XN2D2WBTH9",
@@ -12151,7 +12520,7 @@
         "averageRank": "43.0",
         "dtcScore": "82.86",
         "hobbyScore": "0.00",
-        "rank": 110
+        "rank": 113
       },
       {
         "userId": "cShLO2GHnIMk",
@@ -12252,7 +12621,7 @@
         "averageRank": "19.8",
         "dtcScore": "82.53",
         "hobbyScore": "0.00",
-        "rank": 111
+        "rank": 114
       },
       {
         "userId": "NucPdUkWayzD",
@@ -12299,7 +12668,7 @@
         "averageRank": 23,
         "dtcScore": "82.50",
         "hobbyScore": "0.00",
-        "rank": 112
+        "rank": 115
       },
       {
         "userId": "BLB28PKJ5U",
@@ -12429,7 +12798,7 @@
         "averageRank": "29.0",
         "dtcScore": "82.43",
         "hobbyScore": "0.00",
-        "rank": 113
+        "rank": 116
       },
       {
         "userId": "rzabCbO3PG",
@@ -12495,7 +12864,7 @@
         "averageRank": "12.5",
         "dtcScore": "82.43",
         "hobbyScore": "0.00",
-        "rank": 114
+        "rank": 117
       },
       {
         "userId": "MbjgGMUqFilK",
@@ -12587,7 +12956,7 @@
         "averageRank": "21.3",
         "dtcScore": "81.88",
         "hobbyScore": "1.00",
-        "rank": 115
+        "rank": 118
       },
       {
         "userId": "iy5qHPMVmA",
@@ -12660,7 +13029,7 @@
         "averageRank": "33.5",
         "dtcScore": "80.37",
         "hobbyScore": "0.00",
-        "rank": 116
+        "rank": 119
       },
       {
         "userId": "48DY8N0F4H",
@@ -12733,7 +13102,7 @@
         "averageRank": "45.0",
         "dtcScore": "79.30",
         "hobbyScore": "0.00",
-        "rank": 117
+        "rank": 120
       },
       {
         "userId": "KJE6Dm85fVho",
@@ -12844,7 +13213,7 @@
         "averageRank": "37.8",
         "dtcScore": "79.22",
         "hobbyScore": "1.00",
-        "rank": 118
+        "rank": 121
       },
       {
         "userId": "CKoC6Khxompo",
@@ -12929,7 +13298,7 @@
         "averageRank": "13.3",
         "dtcScore": "79.13",
         "hobbyScore": "0.00",
-        "rank": 119
+        "rank": 122
       },
       {
         "userId": "j3wejxW81s",
@@ -12995,7 +13364,7 @@
         "averageRank": "22.5",
         "dtcScore": "77.20",
         "hobbyScore": "0.00",
-        "rank": 120
+        "rank": 123
       },
       {
         "userId": "VA0R2JW0LP",
@@ -13042,7 +13411,7 @@
         "averageRank": 14,
         "dtcScore": "76.82",
         "hobbyScore": "0.00",
-        "rank": 121
+        "rank": 124
       },
       {
         "userId": "b9ueYmGhOM",
@@ -13089,7 +13458,7 @@
         "averageRank": 27,
         "dtcScore": "76.15",
         "hobbyScore": "0.00",
-        "rank": 122
+        "rank": 125
       },
       {
         "userId": "6GTA5CEUDQ",
@@ -13155,7 +13524,7 @@
         "averageRank": "29.0",
         "dtcScore": "75.93",
         "hobbyScore": "0.00",
-        "rank": 123
+        "rank": 126
       },
       {
         "userId": "T04282ELRF",
@@ -13202,7 +13571,7 @@
         "averageRank": 23,
         "dtcScore": "75.69",
         "hobbyScore": "0.00",
-        "rank": 124
+        "rank": 127
       },
       {
         "userId": "VSLQaQfKMEj7",
@@ -13287,7 +13656,7 @@
         "averageRank": "44.3",
         "dtcScore": "75.40",
         "hobbyScore": "0.00",
-        "rank": 125
+        "rank": 128
       },
       {
         "userId": "0FA0QL1VPW",
@@ -13346,7 +13715,7 @@
         "averageRank": "18.0",
         "dtcScore": "74.17",
         "hobbyScore": "0.00",
-        "rank": 126
+        "rank": 129
       },
       {
         "userId": "18LACHH2VT",
@@ -13412,7 +13781,7 @@
         "averageRank": "11.5",
         "dtcScore": "74.07",
         "hobbyScore": "0.00",
-        "rank": 127
+        "rank": 130
       },
       {
         "userId": "ioGsFcvJzmSU",
@@ -13453,7 +13822,7 @@
         "averageRank": 1,
         "dtcScore": "74.00",
         "hobbyScore": "0.00",
-        "rank": 128
+        "rank": 131
       },
       {
         "userId": "IAASzJvrqcDX",
@@ -13494,7 +13863,7 @@
         "averageRank": 17,
         "dtcScore": "72.30",
         "hobbyScore": "0.00",
-        "rank": 129
+        "rank": 132
       },
       {
         "userId": "j1q8untWVm",
@@ -13535,7 +13904,92 @@
         "averageRank": 11,
         "dtcScore": "72.11",
         "hobbyScore": "3.00",
-        "rank": 130
+        "rank": 133
+      },
+      {
+        "userId": "KaUtA6jSKUj3",
+        "name": "Michael Schoonenberg",
+        "numEvents": 3,
+        "armies": [
+          {
+            "name": "Orks",
+            "count": 3,
+            "score": 71.16,
+            "events": [
+              {
+                "name": "The Phoenix GT: End of Summer Showdown",
+                "eventId": "dxdECTvyLgQH",
+                "numberOfRounds": 5,
+                "eventDtcScore": "38.08"
+              },
+              {
+                "name": "The Angels Reaping",
+                "eventId": "vIHhNMFKkKnV",
+                "numberOfRounds": 3,
+                "eventDtcScore": "18.00"
+              },
+              {
+                "name": "Xterminatus before Xmas",
+                "eventId": "yj0Gx1XG48Ka",
+                "numberOfRounds": 3,
+                "eventDtcScore": "15.08"
+              }
+            ]
+          }
+        ],
+        "teams": [
+          {
+            "name": "The Duck Knights",
+            "count": 3
+          }
+        ],
+        "events": [
+          {
+            "name": "The Phoenix GT: End of Summer Showdown",
+            "eventId": "dxdECTvyLgQH",
+            "numberOfRounds": 5,
+            "eventDtcScore": "38.08",
+            "eventHobbyScore": "0.00",
+            "userId": "KaUtA6jSKUj3",
+            "rank": 51,
+            "army": "Orks",
+            "team": "The Duck Knights",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "The Angels Reaping",
+            "eventId": "vIHhNMFKkKnV",
+            "numberOfRounds": 3,
+            "eventDtcScore": "18.00",
+            "eventHobbyScore": "0.00",
+            "userId": "KaUtA6jSKUj3",
+            "rank": 16,
+            "army": "Orks",
+            "team": "The Duck Knights",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Xterminatus before Xmas",
+            "eventId": "yj0Gx1XG48Ka",
+            "numberOfRounds": 3,
+            "eventDtcScore": "15.08",
+            "eventHobbyScore": "0.00",
+            "userId": "KaUtA6jSKUj3",
+            "rank": 20,
+            "army": "Orks",
+            "team": "The Duck Knights",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          }
+        ],
+        "numWins": 4,
+        "totalRank": 87,
+        "averageRank": "29.0",
+        "dtcScore": "71.16",
+        "hobbyScore": "0.00",
+        "rank": 134
       },
       {
         "userId": "ToXqzUXFkO",
@@ -13576,7 +14030,7 @@
         "averageRank": 3,
         "dtcScore": "70.30",
         "hobbyScore": "0.00",
-        "rank": 131
+        "rank": 135
       },
       {
         "userId": "2UAWJD4BK2",
@@ -13617,54 +14071,7 @@
         "averageRank": 4,
         "dtcScore": "68.45",
         "hobbyScore": "0.00",
-        "rank": 132
-      },
-      {
-        "userId": "6r6ZWJPqHY",
-        "name": "jordie necron",
-        "numEvents": 1,
-        "armies": [
-          {
-            "name": "Necrons",
-            "count": 1,
-            "score": 67.78,
-            "events": [
-              {
-                "name": "Madness in the middle",
-                "eventId": "6xvgs87zYbPU",
-                "numberOfRounds": 4,
-                "eventDtcScore": "67.78"
-              }
-            ]
-          }
-        ],
-        "teams": [
-          {
-            "name": "Sector 070",
-            "count": 1
-          }
-        ],
-        "events": [
-          {
-            "name": "Madness in the middle",
-            "eventId": "6xvgs87zYbPU",
-            "numberOfRounds": 4,
-            "eventDtcScore": "67.78",
-            "eventHobbyScore": "0.00",
-            "userId": "6r6ZWJPqHY",
-            "rank": 20,
-            "army": "Necrons",
-            "team": "Sector 070",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          }
-        ],
-        "numWins": 2,
-        "totalRank": 20,
-        "averageRank": 20,
-        "dtcScore": "67.78",
-        "hobbyScore": "0.00",
-        "rank": 133
+        "rank": 136
       },
       {
         "userId": "wdmi6GN1eIZo",
@@ -13711,7 +14118,7 @@
         "averageRank": 2,
         "dtcScore": "67.13",
         "hobbyScore": "0.00",
-        "rank": 134
+        "rank": 137
       },
       {
         "userId": "lZfSqe4Y0IGS",
@@ -13777,7 +14184,7 @@
         "averageRank": "9.5",
         "dtcScore": "67.12",
         "hobbyScore": "0.00",
-        "rank": 135
+        "rank": 138
       },
       {
         "userId": "ef9cVB8uIx",
@@ -13824,7 +14231,7 @@
         "averageRank": 33,
         "dtcScore": "66.63",
         "hobbyScore": "0.00",
-        "rank": 136
+        "rank": 139
       },
       {
         "userId": "VA13NBVK3X",
@@ -13871,7 +14278,7 @@
         "averageRank": 28,
         "dtcScore": "66.46",
         "hobbyScore": "0.00",
-        "rank": 137
+        "rank": 140
       },
       {
         "userId": "QDE9uwdYufAo",
@@ -13918,7 +14325,7 @@
         "averageRank": 21,
         "dtcScore": "66.28",
         "hobbyScore": "0.00",
-        "rank": 138
+        "rank": 141
       },
       {
         "userId": "DwgBLgWQEe",
@@ -13995,7 +14402,7 @@
         "averageRank": "20.5",
         "dtcScore": "66.10",
         "hobbyScore": "0.00",
-        "rank": 139
+        "rank": 142
       },
       {
         "userId": "2eizFwsF3W",
@@ -14079,7 +14486,7 @@
         "averageRank": "28.0",
         "dtcScore": "65.66",
         "hobbyScore": "0.00",
-        "rank": 140
+        "rank": 143
       },
       {
         "userId": "E9ogfz2UDf4m",
@@ -14126,7 +14533,7 @@
         "averageRank": 22,
         "dtcScore": "64.77",
         "hobbyScore": "0.00",
-        "rank": 141
+        "rank": 144
       },
       {
         "userId": "dAPlibmodi",
@@ -14199,7 +14606,7 @@
         "averageRank": "38.0",
         "dtcScore": "64.53",
         "hobbyScore": "0.00",
-        "rank": 142
+        "rank": 145
       },
       {
         "userId": "D8AVB1NECK",
@@ -14265,54 +14672,7 @@
         "averageRank": "39.0",
         "dtcScore": "63.45",
         "hobbyScore": "0.00",
-        "rank": 143
-      },
-      {
-        "userId": "CT9MTXB661",
-        "name": "Sam Williams",
-        "numEvents": 1,
-        "armies": [
-          {
-            "name": "Aeldari",
-            "count": 1,
-            "score": 63.27,
-            "events": [
-              {
-                "name": "Bloodstorm.nl - Eye of Terror - 04-04-2026",
-                "eventId": "88OpQWEdwuFA",
-                "numberOfRounds": 3,
-                "eventDtcScore": "63.27"
-              }
-            ]
-          }
-        ],
-        "teams": [
-          {
-            "name": "The Order",
-            "count": 1
-          }
-        ],
-        "events": [
-          {
-            "name": "Bloodstorm.nl - Eye of Terror - 04-04-2026",
-            "eventId": "88OpQWEdwuFA",
-            "numberOfRounds": 3,
-            "eventDtcScore": "63.27",
-            "eventHobbyScore": "0.00",
-            "userId": "CT9MTXB661",
-            "rank": 5,
-            "army": "Aeldari",
-            "team": "The Order",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          }
-        ],
-        "numWins": 2,
-        "totalRank": 5,
-        "averageRank": 5,
-        "dtcScore": "63.27",
-        "hobbyScore": "0.00",
-        "rank": 144
+        "rank": 146
       },
       {
         "userId": "3UYu9j00Jz",
@@ -14378,7 +14738,7 @@
         "averageRank": "14.0",
         "dtcScore": "61.66",
         "hobbyScore": "0.00",
-        "rank": 145
+        "rank": 147
       },
       {
         "userId": "PhCB5Cs7YH3o",
@@ -14444,7 +14804,7 @@
         "averageRank": "13.0",
         "dtcScore": "61.30",
         "hobbyScore": "0.00",
-        "rank": 146
+        "rank": 148
       },
       {
         "userId": "R7DVQD3P2T",
@@ -14491,7 +14851,7 @@
         "averageRank": 8,
         "dtcScore": "61.05",
         "hobbyScore": "0.00",
-        "rank": 147
+        "rank": 149
       },
       {
         "userId": "2DEfddlsEo",
@@ -14557,7 +14917,7 @@
         "averageRank": "24.5",
         "dtcScore": "61.05",
         "hobbyScore": "0.00",
-        "rank": 148
+        "rank": 150
       },
       {
         "userId": "I9XKFabyXcmj",
@@ -14598,7 +14958,91 @@
         "averageRank": 6,
         "dtcScore": "60.83",
         "hobbyScore": "0.00",
-        "rank": 149
+        "rank": 151
+      },
+      {
+        "userId": "EtUqtfzfnjna",
+        "name": "Wouter Luiten",
+        "numEvents": 3,
+        "armies": [
+          {
+            "name": "Chaos Space Marines",
+            "count": 2,
+            "score": 12.14,
+            "events": [
+              {
+                "name": "The Phoenix GT: End of Summer Showdown",
+                "eventId": "dxdECTvyLgQH",
+                "numberOfRounds": 5,
+                "eventDtcScore": "4.76"
+              },
+              {
+                "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
+                "eventId": "v8uZ5pThBjTK",
+                "numberOfRounds": 5,
+                "eventDtcScore": "7.38"
+              }
+            ]
+          },
+          {
+            "name": "World Eaters",
+            "count": 1,
+            "score": 48.27,
+            "events": [
+              {
+                "name": "Xterminatus before Xmas",
+                "eventId": "yj0Gx1XG48Ka",
+                "numberOfRounds": 3,
+                "eventDtcScore": "48.27"
+              }
+            ]
+          }
+        ],
+        "teams": [],
+        "events": [
+          {
+            "name": "Xterminatus before Xmas",
+            "eventId": "yj0Gx1XG48Ka",
+            "numberOfRounds": 3,
+            "eventDtcScore": "48.27",
+            "eventHobbyScore": "0.00",
+            "userId": "EtUqtfzfnjna",
+            "rank": 9,
+            "army": "World Eaters",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
+            "eventId": "v8uZ5pThBjTK",
+            "numberOfRounds": 5,
+            "eventDtcScore": "7.38",
+            "eventHobbyScore": "0.00",
+            "userId": "EtUqtfzfnjna",
+            "rank": 60,
+            "army": "Chaos Space Marines",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "The Phoenix GT: End of Summer Showdown",
+            "eventId": "dxdECTvyLgQH",
+            "numberOfRounds": 5,
+            "eventDtcScore": "4.76",
+            "eventHobbyScore": "0.00",
+            "userId": "EtUqtfzfnjna",
+            "rank": 72,
+            "army": "Chaos Space Marines",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          }
+        ],
+        "numWins": 3,
+        "totalRank": 141,
+        "averageRank": "47.0",
+        "dtcScore": "60.41",
+        "hobbyScore": "0.00",
+        "rank": 152
       },
       {
         "userId": "QBE4W30CMG",
@@ -14664,7 +15108,73 @@
         "averageRank": "25.0",
         "dtcScore": "59.20",
         "hobbyScore": "0.00",
-        "rank": 150
+        "rank": 153
+      },
+      {
+        "userId": "qTCSj5tdkoqt",
+        "name": "Geert Verhoeven",
+        "numEvents": 2,
+        "armies": [
+          {
+            "name": "Orks",
+            "count": 1,
+            "score": 25.61,
+            "events": [
+              {
+                "name": "Madness in the middle",
+                "eventId": "6xvgs87zYbPU",
+                "numberOfRounds": 4,
+                "eventDtcScore": "25.61"
+              }
+            ]
+          },
+          {
+            "name": "Adeptus Astartes",
+            "count": 1,
+            "score": 33.18,
+            "events": [
+              {
+                "name": "Xterminatus before Xmas",
+                "eventId": "yj0Gx1XG48Ka",
+                "numberOfRounds": 3,
+                "eventDtcScore": "33.18"
+              }
+            ]
+          }
+        ],
+        "teams": [],
+        "events": [
+          {
+            "name": "Xterminatus before Xmas",
+            "eventId": "yj0Gx1XG48Ka",
+            "numberOfRounds": 3,
+            "eventDtcScore": "33.18",
+            "eventHobbyScore": "0.00",
+            "userId": "qTCSj5tdkoqt",
+            "rank": 14,
+            "army": "Space Marines (Astartes)",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Madness in the middle",
+            "eventId": "6xvgs87zYbPU",
+            "numberOfRounds": 4,
+            "eventDtcScore": "25.61",
+            "eventHobbyScore": "0.00",
+            "userId": "qTCSj5tdkoqt",
+            "rank": 48,
+            "army": "Orks",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          }
+        ],
+        "numWins": 2,
+        "totalRank": 62,
+        "averageRank": "31.0",
+        "dtcScore": "58.79",
+        "hobbyScore": "0.00",
+        "rank": 154
       },
       {
         "userId": "jc7G1n9P3cNN",
@@ -14767,7 +15277,7 @@
         "averageRank": "32.8",
         "dtcScore": "58.23",
         "hobbyScore": "0.00",
-        "rank": 151
+        "rank": 155
       },
       {
         "userId": "UFPA818IVNIW",
@@ -14814,73 +15324,7 @@
         "averageRank": 9,
         "dtcScore": "57.24",
         "hobbyScore": "0.00",
-        "rank": 152
-      },
-      {
-        "userId": "KaUtA6jSKUj3",
-        "name": "Michael Schoonenberg",
-        "numEvents": 2,
-        "armies": [
-          {
-            "name": "Orks",
-            "count": 2,
-            "score": 56.08,
-            "events": [
-              {
-                "name": "The Phoenix GT: End of Summer Showdown",
-                "eventId": "dxdECTvyLgQH",
-                "numberOfRounds": 5,
-                "eventDtcScore": "38.08"
-              },
-              {
-                "name": "The Angels Reaping",
-                "eventId": "vIHhNMFKkKnV",
-                "numberOfRounds": 3,
-                "eventDtcScore": "18.00"
-              }
-            ]
-          }
-        ],
-        "teams": [
-          {
-            "name": "The Duck Knights",
-            "count": 2
-          }
-        ],
-        "events": [
-          {
-            "name": "The Phoenix GT: End of Summer Showdown",
-            "eventId": "dxdECTvyLgQH",
-            "numberOfRounds": 5,
-            "eventDtcScore": "38.08",
-            "eventHobbyScore": "0.00",
-            "userId": "KaUtA6jSKUj3",
-            "rank": 51,
-            "army": "Orks",
-            "team": "The Duck Knights",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "The Angels Reaping",
-            "eventId": "vIHhNMFKkKnV",
-            "numberOfRounds": 3,
-            "eventDtcScore": "18.00",
-            "eventHobbyScore": "0.00",
-            "userId": "KaUtA6jSKUj3",
-            "rank": 16,
-            "army": "Orks",
-            "team": "The Duck Knights",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          }
-        ],
-        "numWins": 3,
-        "totalRank": 67,
-        "averageRank": "33.5",
-        "dtcScore": "56.08",
-        "hobbyScore": "0.00",
-        "rank": 153
+        "rank": 156
       },
       {
         "userId": "NvkOKjD8kO",
@@ -14927,7 +15371,54 @@
         "averageRank": 34,
         "dtcScore": "55.38",
         "hobbyScore": "0.00",
-        "rank": 154
+        "rank": 157
+      },
+      {
+        "userId": "Azphj28fHsjh",
+        "name": "Donovan Van der Kleij",
+        "numEvents": 1,
+        "armies": [
+          {
+            "name": "Aeldari",
+            "count": 1,
+            "score": 54.3,
+            "events": [
+              {
+                "name": "Xterminatus before Xmas",
+                "eventId": "yj0Gx1XG48Ka",
+                "numberOfRounds": 3,
+                "eventDtcScore": "54.30"
+              }
+            ]
+          }
+        ],
+        "teams": [
+          {
+            "name": "Sector 070",
+            "count": 1
+          }
+        ],
+        "events": [
+          {
+            "name": "Xterminatus before Xmas",
+            "eventId": "yj0Gx1XG48Ka",
+            "numberOfRounds": 3,
+            "eventDtcScore": "54.30",
+            "eventHobbyScore": "0.00",
+            "userId": "Azphj28fHsjh",
+            "rank": 7,
+            "army": "Aeldari",
+            "team": "Sector 070",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          }
+        ],
+        "numWins": 2,
+        "totalRank": 7,
+        "averageRank": 7,
+        "dtcScore": "54.30",
+        "hobbyScore": "0.00",
+        "rank": 158
       },
       {
         "userId": "61t2okJcUl",
@@ -14974,7 +15465,7 @@
         "averageRank": 6,
         "dtcScore": "54.00",
         "hobbyScore": "0.00",
-        "rank": 155
+        "rank": 159
       },
       {
         "userId": "44VG9198MP",
@@ -15021,7 +15512,7 @@
         "averageRank": 41,
         "dtcScore": "53.94",
         "hobbyScore": "0.00",
-        "rank": 156
+        "rank": 160
       },
       {
         "userId": "oAlaJi0kEF",
@@ -15068,7 +15559,7 @@
         "averageRank": 5,
         "dtcScore": "53.70",
         "hobbyScore": "0.00",
-        "rank": 157
+        "rank": 161
       },
       {
         "userId": "xXMrG4Pwio3V",
@@ -15134,7 +15625,7 @@
         "averageRank": "26.5",
         "dtcScore": "53.65",
         "hobbyScore": "0.00",
-        "rank": 158
+        "rank": 162
       },
       {
         "userId": "lp8ZzEFgYDqV",
@@ -15211,7 +15702,7 @@
         "averageRank": "32.7",
         "dtcScore": "52.40",
         "hobbyScore": "3.00",
-        "rank": 159
+        "rank": 163
       },
       {
         "userId": "cNqq1wtEvEcN",
@@ -15252,7 +15743,7 @@
         "averageRank": 13,
         "dtcScore": "51.80",
         "hobbyScore": "0.00",
-        "rank": 160
+        "rank": 164
       },
       {
         "userId": "RGgTnCpgNT",
@@ -15299,7 +15790,7 @@
         "averageRank": 36,
         "dtcScore": "51.69",
         "hobbyScore": "0.00",
-        "rank": 161
+        "rank": 165
       },
       {
         "userId": "B2D81N3JNH",
@@ -15346,7 +15837,7 @@
         "averageRank": 12,
         "dtcScore": "51.11",
         "hobbyScore": "0.00",
-        "rank": 162
+        "rank": 166
       },
       {
         "userId": "925MLUNJ9T",
@@ -15393,7 +15884,7 @@
         "averageRank": 32,
         "dtcScore": "49.71",
         "hobbyScore": "0.00",
-        "rank": 163
+        "rank": 167
       },
       {
         "userId": "Y7TRY4YWF3",
@@ -15440,7 +15931,7 @@
         "averageRank": 44,
         "dtcScore": "49.18",
         "hobbyScore": "0.00",
-        "rank": 164
+        "rank": 168
       },
       {
         "userId": "IJ2jWVdEW5YD",
@@ -15487,7 +15978,7 @@
         "averageRank": 33,
         "dtcScore": "48.20",
         "hobbyScore": "0.00",
-        "rank": 165
+        "rank": 169
       },
       {
         "userId": "5HBN1JHN57",
@@ -15534,7 +16025,7 @@
         "averageRank": 39,
         "dtcScore": "46.15",
         "hobbyScore": "0.00",
-        "rank": 166
+        "rank": 170
       },
       {
         "userId": "akC5XJ0wsH",
@@ -15575,7 +16066,7 @@
         "averageRank": 46,
         "dtcScore": "46.01",
         "hobbyScore": "0.00",
-        "rank": 167
+        "rank": 171
       },
       {
         "userId": "9WDN03KDPR",
@@ -15641,7 +16132,7 @@
         "averageRank": "21.5",
         "dtcScore": "44.65",
         "hobbyScore": "0.00",
-        "rank": 168
+        "rank": 172
       },
       {
         "userId": "6eVpJ13hfVwH",
@@ -15688,7 +16179,7 @@
         "averageRank": 17,
         "dtcScore": "44.40",
         "hobbyScore": "0.00",
-        "rank": 169
+        "rank": 173
       },
       {
         "userId": "NTTWVH5KNC",
@@ -15761,7 +16252,7 @@
         "averageRank": "29.0",
         "dtcScore": "44.40",
         "hobbyScore": "0.00",
-        "rank": 170
+        "rank": 174
       },
       {
         "userId": "CZz3lUpxKh",
@@ -15831,7 +16322,7 @@
         "averageRank": "15.5",
         "dtcScore": "44.25",
         "hobbyScore": "0.00",
-        "rank": 171
+        "rank": 175
       },
       {
         "userId": "VWpUwLvhY6ML",
@@ -15872,7 +16363,7 @@
         "averageRank": 13,
         "dtcScore": "43.80",
         "hobbyScore": "0.00",
-        "rank": 172
+        "rank": 176
       },
       {
         "userId": "mDFcqPld5A",
@@ -15919,7 +16410,7 @@
         "averageRank": 9,
         "dtcScore": "43.20",
         "hobbyScore": "0.00",
-        "rank": 173
+        "rank": 177
       },
       {
         "userId": "99kYd61oIB",
@@ -15960,7 +16451,7 @@
         "averageRank": 9,
         "dtcScore": "43.20",
         "hobbyScore": "3.00",
-        "rank": 174
+        "rank": 178
       },
       {
         "userId": "JKHTXU22UQ",
@@ -16026,7 +16517,7 @@
         "averageRank": "15.5",
         "dtcScore": "42.98",
         "hobbyScore": "0.00",
-        "rank": 175
+        "rank": 179
       },
       {
         "userId": "8BrXrWp2up9x",
@@ -16073,7 +16564,7 @@
         "averageRank": 16,
         "dtcScore": "42.93",
         "hobbyScore": "0.00",
-        "rank": 176
+        "rank": 180
       },
       {
         "userId": "lNP7C7AGBMm9",
@@ -16120,7 +16611,7 @@
         "averageRank": 9,
         "dtcScore": "42.66",
         "hobbyScore": "0.00",
-        "rank": 177
+        "rank": 181
       },
       {
         "userId": "2wi4mercIL",
@@ -16167,7 +16658,7 @@
         "averageRank": 18,
         "dtcScore": "42.55",
         "hobbyScore": "0.00",
-        "rank": 178
+        "rank": 182
       },
       {
         "userId": "nsWAsQLyy9",
@@ -16214,7 +16705,73 @@
         "averageRank": 41,
         "dtcScore": "42.46",
         "hobbyScore": "0.00",
-        "rank": 179
+        "rank": 183
+      },
+      {
+        "userId": "9S216FQeKvs9",
+        "name": "Pim Peperkamp",
+        "numEvents": 2,
+        "armies": [
+          {
+            "name": "Blood Angels",
+            "count": 2,
+            "score": 40.78,
+            "events": [
+              {
+                "name": "The Phoenix GT: End of Summer Showdown",
+                "eventId": "dxdECTvyLgQH",
+                "numberOfRounds": 5,
+                "eventDtcScore": "31.73"
+              },
+              {
+                "name": "Xterminatus before Xmas",
+                "eventId": "yj0Gx1XG48Ka",
+                "numberOfRounds": 3,
+                "eventDtcScore": "9.05"
+              }
+            ]
+          }
+        ],
+        "teams": [
+          {
+            "name": "The Duck Knights",
+            "count": 2
+          }
+        ],
+        "events": [
+          {
+            "name": "The Phoenix GT: End of Summer Showdown",
+            "eventId": "dxdECTvyLgQH",
+            "numberOfRounds": 5,
+            "eventDtcScore": "31.73",
+            "eventHobbyScore": "0.00",
+            "userId": "9S216FQeKvs9",
+            "rank": 55,
+            "army": "Blood Angels",
+            "team": "The Duck Knights",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Xterminatus before Xmas",
+            "eventId": "yj0Gx1XG48Ka",
+            "numberOfRounds": 3,
+            "eventDtcScore": "9.05",
+            "eventHobbyScore": "0.00",
+            "userId": "9S216FQeKvs9",
+            "rank": 22,
+            "army": "Blood Angels",
+            "team": "The Duck Knights",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          }
+        ],
+        "numWins": 2,
+        "totalRank": 77,
+        "averageRank": "38.5",
+        "dtcScore": "40.78",
+        "hobbyScore": "0.00",
+        "rank": 184
       },
       {
         "userId": "WGRF908PRQ",
@@ -16287,7 +16844,7 @@
         "averageRank": "39.0",
         "dtcScore": "40.64",
         "hobbyScore": "0.00",
-        "rank": 180
+        "rank": 185
       },
       {
         "userId": "HrvKDM0jK6",
@@ -16378,7 +16935,7 @@
         "averageRank": "34.7",
         "dtcScore": "40.49",
         "hobbyScore": "0.00",
-        "rank": 181
+        "rank": 186
       },
       {
         "userId": "CHs5slNJ1F",
@@ -16419,7 +16976,7 @@
         "averageRank": 10,
         "dtcScore": "39.60",
         "hobbyScore": "0.00",
-        "rank": 182
+        "rank": 187
       },
       {
         "userId": "K9JP4WTDME",
@@ -16466,7 +17023,7 @@
         "averageRank": 11,
         "dtcScore": "39.38",
         "hobbyScore": "0.00",
-        "rank": 183
+        "rank": 188
       },
       {
         "userId": "tKoL7bF4VoLm",
@@ -16513,7 +17070,7 @@
         "averageRank": 39,
         "dtcScore": "39.16",
         "hobbyScore": "0.00",
-        "rank": 184
+        "rank": 189
       },
       {
         "userId": "GqdV3IuwvSUn",
@@ -16560,7 +17117,7 @@
         "averageRank": 18,
         "dtcScore": "38.84",
         "hobbyScore": "0.00",
-        "rank": 185
+        "rank": 190
       },
       {
         "userId": "hXldrMwz1FMi",
@@ -16607,7 +17164,7 @@
         "averageRank": 40,
         "dtcScore": "37.66",
         "hobbyScore": "0.00",
-        "rank": 186
+        "rank": 191
       },
       {
         "userId": "TsKv8DtE9kNn",
@@ -16648,7 +17205,7 @@
         "averageRank": 21,
         "dtcScore": "37.00",
         "hobbyScore": "0.00",
-        "rank": 187
+        "rank": 192
       },
       {
         "userId": "W97DTG5KMM",
@@ -16695,7 +17252,7 @@
         "averageRank": 44,
         "dtcScore": "36.92",
         "hobbyScore": "0.00",
-        "rank": 188
+        "rank": 193
       },
       {
         "userId": "g4VCE9V1s6",
@@ -16742,7 +17299,7 @@
         "averageRank": 19,
         "dtcScore": "36.80",
         "hobbyScore": "3.00",
-        "rank": 189
+        "rank": 194
       },
       {
         "userId": "9162VQDY64",
@@ -16789,7 +17346,54 @@
         "averageRank": 13,
         "dtcScore": "36.20",
         "hobbyScore": "0.00",
-        "rank": 190
+        "rank": 195
+      },
+      {
+        "userId": "W9RiXOS4TUXc",
+        "name": "Simon Hoogerwaard",
+        "numEvents": 1,
+        "armies": [
+          {
+            "name": "Tyranids",
+            "count": 1,
+            "score": 36.2,
+            "events": [
+              {
+                "name": "Xterminatus before Xmas",
+                "eventId": "yj0Gx1XG48Ka",
+                "numberOfRounds": 3,
+                "eventDtcScore": "36.20"
+              }
+            ]
+          }
+        ],
+        "teams": [
+          {
+            "name": "Adeptus alcoholus",
+            "count": 1
+          }
+        ],
+        "events": [
+          {
+            "name": "Xterminatus before Xmas",
+            "eventId": "yj0Gx1XG48Ka",
+            "numberOfRounds": 3,
+            "eventDtcScore": "36.20",
+            "eventHobbyScore": "0.00",
+            "userId": "W9RiXOS4TUXc",
+            "rank": 13,
+            "army": "Tyranids",
+            "team": "Adeptus alcoholus",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          }
+        ],
+        "numWins": 1,
+        "totalRank": 13,
+        "averageRank": 13,
+        "dtcScore": "36.20",
+        "hobbyScore": "0.00",
+        "rank": 196
       },
       {
         "userId": "E2lP7nADA6pP",
@@ -16836,7 +17440,7 @@
         "averageRank": 11,
         "dtcScore": "36.00",
         "hobbyScore": "0.00",
-        "rank": 191
+        "rank": 197
       },
       {
         "userId": "CaLnU6ybkA",
@@ -16883,7 +17487,7 @@
         "averageRank": 9,
         "dtcScore": "35.80",
         "hobbyScore": "0.00",
-        "rank": 192
+        "rank": 198
       },
       {
         "userId": "NoszkIL0oj",
@@ -16924,7 +17528,7 @@
         "averageRank": 22,
         "dtcScore": "35.15",
         "hobbyScore": "0.00",
-        "rank": 193
+        "rank": 199
       },
       {
         "userId": "8AJFV8V17W",
@@ -16983,7 +17587,7 @@
         "averageRank": "37.5",
         "dtcScore": "35.08",
         "hobbyScore": "0.00",
-        "rank": 194
+        "rank": 200
       },
       {
         "userId": "F7leATbFXzpf",
@@ -17030,7 +17634,7 @@
         "averageRank": 54,
         "dtcScore": "33.32",
         "hobbyScore": "0.00",
-        "rank": 195
+        "rank": 201
       },
       {
         "userId": "0WD9BP3LK1",
@@ -17071,7 +17675,7 @@
         "averageRank": 23,
         "dtcScore": "33.30",
         "hobbyScore": "0.00",
-        "rank": 196
+        "rank": 202
       },
       {
         "userId": "13EN95VQPU",
@@ -17118,7 +17722,7 @@
         "averageRank": 46,
         "dtcScore": "33.23",
         "hobbyScore": "3.00",
-        "rank": 197
+        "rank": 203
       },
       {
         "userId": "WB5G3VLK60",
@@ -17165,54 +17769,7 @@
         "averageRank": 14,
         "dtcScore": "33.18",
         "hobbyScore": "0.00",
-        "rank": 198
-      },
-      {
-        "userId": "qHo7PZt9EKFb",
-        "name": "Laurens Brakel",
-        "numEvents": 1,
-        "armies": [
-          {
-            "name": "Adeptus Astartes",
-            "count": 1,
-            "score": 33.14,
-            "events": [
-              {
-                "name": "Madness in the middle",
-                "eventId": "6xvgs87zYbPU",
-                "numberOfRounds": 4,
-                "eventDtcScore": "33.14"
-              }
-            ]
-          }
-        ],
-        "teams": [
-          {
-            "name": "Mannen van het wapen",
-            "count": 1
-          }
-        ],
-        "events": [
-          {
-            "name": "Madness in the middle",
-            "eventId": "6xvgs87zYbPU",
-            "numberOfRounds": 4,
-            "eventDtcScore": "33.14",
-            "eventHobbyScore": "0.00",
-            "userId": "qHo7PZt9EKFb",
-            "rank": 43,
-            "army": "Adeptus Astartes",
-            "team": "Mannen van het wapen",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          }
-        ],
-        "numWins": 1,
-        "totalRank": 43,
-        "averageRank": 43,
-        "dtcScore": "33.14",
-        "hobbyScore": "0.00",
-        "rank": 199
+        "rank": 204
       },
       {
         "userId": "dWseMx1RtejW",
@@ -17253,7 +17810,7 @@
         "averageRank": 13,
         "dtcScore": "32.82",
         "hobbyScore": "0.00",
-        "rank": 200
+        "rank": 205
       },
       {
         "userId": "iKEL7fZbuQQt",
@@ -17312,7 +17869,7 @@
         "averageRank": "28.5",
         "dtcScore": "32.42",
         "hobbyScore": "0.00",
-        "rank": 201
+        "rank": 206
       },
       {
         "userId": "f6vUmsHLNv",
@@ -17359,54 +17916,7 @@
         "averageRank": 12,
         "dtcScore": "32.40",
         "hobbyScore": "1.00",
-        "rank": 202
-      },
-      {
-        "userId": "9S216FQeKvs9",
-        "name": "Pim Peperkamp",
-        "numEvents": 1,
-        "armies": [
-          {
-            "name": "Blood Angels",
-            "count": 1,
-            "score": 31.73,
-            "events": [
-              {
-                "name": "The Phoenix GT: End of Summer Showdown",
-                "eventId": "dxdECTvyLgQH",
-                "numberOfRounds": 5,
-                "eventDtcScore": "31.73"
-              }
-            ]
-          }
-        ],
-        "teams": [
-          {
-            "name": "The Duck Knights",
-            "count": 1
-          }
-        ],
-        "events": [
-          {
-            "name": "The Phoenix GT: End of Summer Showdown",
-            "eventId": "dxdECTvyLgQH",
-            "numberOfRounds": 5,
-            "eventDtcScore": "31.73",
-            "eventHobbyScore": "0.00",
-            "userId": "9S216FQeKvs9",
-            "rank": 55,
-            "army": "Blood Angels",
-            "team": "The Duck Knights",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          }
-        ],
-        "numWins": 2,
-        "totalRank": 55,
-        "averageRank": 55,
-        "dtcScore": "31.73",
-        "hobbyScore": "0.00",
-        "rank": 203
+        "rank": 207
       },
       {
         "userId": "PPE127GFRC",
@@ -17447,7 +17957,7 @@
         "averageRank": 44,
         "dtcScore": "31.63",
         "hobbyScore": "0.00",
-        "rank": 204
+        "rank": 208
       },
       {
         "userId": "C3uOuXmsWn",
@@ -17488,7 +17998,7 @@
         "averageRank": 10,
         "dtcScore": "31.32",
         "hobbyScore": "3.00",
-        "rank": 205
+        "rank": 209
       },
       {
         "userId": "nPfLbCAykPOD",
@@ -17553,7 +18063,7 @@
         "averageRank": "20.0",
         "dtcScore": "30.37",
         "hobbyScore": "0.00",
-        "rank": 206
+        "rank": 210
       },
       {
         "userId": "X3XDkB0qni",
@@ -17600,7 +18110,114 @@
         "averageRank": 15,
         "dtcScore": "30.17",
         "hobbyScore": "0.00",
-        "rank": 207
+        "rank": 211
+      },
+      {
+        "userId": "YBBXMYGCY6",
+        "name": "Vincent van der Mark",
+        "numEvents": 1,
+        "armies": [
+          {
+            "name": "Adeptus Astartes",
+            "count": 1,
+            "score": 30.17,
+            "events": [
+              {
+                "name": "Xterminatus before Xmas",
+                "eventId": "yj0Gx1XG48Ka",
+                "numberOfRounds": 3,
+                "eventDtcScore": "30.17"
+              }
+            ]
+          }
+        ],
+        "teams": [],
+        "events": [
+          {
+            "name": "Xterminatus before Xmas",
+            "eventId": "yj0Gx1XG48Ka",
+            "numberOfRounds": 3,
+            "eventDtcScore": "30.17",
+            "eventHobbyScore": "0.00",
+            "userId": "YBBXMYGCY6",
+            "rank": 15,
+            "army": "Adeptus Astartes",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          }
+        ],
+        "numWins": 1,
+        "totalRank": 15,
+        "averageRank": 15,
+        "dtcScore": "30.17",
+        "hobbyScore": "0.00",
+        "rank": 212
+      },
+      {
+        "userId": "Vwj4VVcWWnkE",
+        "name": "Dominik Jasper",
+        "numEvents": 2,
+        "armies": [
+          {
+            "name": "Chaos Space Marines",
+            "count": 1,
+            "score": 9.04,
+            "events": [
+              {
+                "name": "Madness in the middle",
+                "eventId": "6xvgs87zYbPU",
+                "numberOfRounds": 4,
+                "eventDtcScore": "9.04"
+              }
+            ]
+          },
+          {
+            "name": "Necrons",
+            "count": 1,
+            "score": 21.12,
+            "events": [
+              {
+                "name": "Xterminatus before Xmas",
+                "eventId": "yj0Gx1XG48Ka",
+                "numberOfRounds": 3,
+                "eventDtcScore": "21.12"
+              }
+            ]
+          }
+        ],
+        "teams": [],
+        "events": [
+          {
+            "name": "Xterminatus before Xmas",
+            "eventId": "yj0Gx1XG48Ka",
+            "numberOfRounds": 3,
+            "eventDtcScore": "21.12",
+            "eventHobbyScore": "0.00",
+            "userId": "Vwj4VVcWWnkE",
+            "rank": 18,
+            "army": "Necrons",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          },
+          {
+            "name": "Madness in the middle",
+            "eventId": "6xvgs87zYbPU",
+            "numberOfRounds": 4,
+            "eventDtcScore": "9.04",
+            "eventHobbyScore": "0.00",
+            "userId": "Vwj4VVcWWnkE",
+            "rank": 59,
+            "army": "Chaos Space Marines",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          }
+        ],
+        "numWins": 2,
+        "totalRank": 77,
+        "averageRank": "38.5",
+        "dtcScore": "30.16",
+        "hobbyScore": "0.00",
+        "rank": 213
       },
       {
         "userId": "EH9uAKuscFDc",
@@ -17641,7 +18258,7 @@
         "averageRank": 45,
         "dtcScore": "30.13",
         "hobbyScore": "0.00",
-        "rank": 208
+        "rank": 214
       },
       {
         "userId": "86zB0BVMWX4s",
@@ -17688,7 +18305,7 @@
         "averageRank": 25,
         "dtcScore": "29.60",
         "hobbyScore": "0.00",
-        "rank": 209
+        "rank": 215
       },
       {
         "userId": "V92QAWWUQ7",
@@ -17735,7 +18352,7 @@
         "averageRank": 48,
         "dtcScore": "29.54",
         "hobbyScore": "0.00",
-        "rank": 210
+        "rank": 216
       },
       {
         "userId": "CihR0If8Th8v",
@@ -17776,7 +18393,7 @@
         "averageRank": 19,
         "dtcScore": "29.20",
         "hobbyScore": "0.00",
-        "rank": 211
+        "rank": 217
       },
       {
         "userId": "FVukvdfQ160Z",
@@ -17823,7 +18440,7 @@
         "averageRank": 23,
         "dtcScore": "28.62",
         "hobbyScore": "3.00",
-        "rank": 212
+        "rank": 218
       },
       {
         "userId": "eH9WnmBVOSGm",
@@ -17870,7 +18487,7 @@
         "averageRank": 57,
         "dtcScore": "28.56",
         "hobbyScore": "0.00",
-        "rank": 213
+        "rank": 219
       },
       {
         "userId": "23UUFiRZDJtH",
@@ -17911,7 +18528,54 @@
         "averageRank": 26,
         "dtcScore": "27.75",
         "hobbyScore": "0.00",
-        "rank": 214
+        "rank": 220
+      },
+      {
+        "userId": "co6Nr4ndNhgP",
+        "name": "Maarten van Brussel",
+        "numEvents": 1,
+        "armies": [
+          {
+            "name": "Adeptus Mechanicus",
+            "count": 1,
+            "score": 27.15,
+            "events": [
+              {
+                "name": "Xterminatus before Xmas",
+                "eventId": "yj0Gx1XG48Ka",
+                "numberOfRounds": 3,
+                "eventDtcScore": "27.15"
+              }
+            ]
+          }
+        ],
+        "teams": [
+          {
+            "name": "Adeptus alcoholus",
+            "count": 1
+          }
+        ],
+        "events": [
+          {
+            "name": "Xterminatus before Xmas",
+            "eventId": "yj0Gx1XG48Ka",
+            "numberOfRounds": 3,
+            "eventDtcScore": "27.15",
+            "eventHobbyScore": "0.00",
+            "userId": "co6Nr4ndNhgP",
+            "rank": 16,
+            "army": "Adeptus Mechanicus",
+            "team": "Adeptus alcoholus",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          }
+        ],
+        "numWins": 1,
+        "totalRank": 16,
+        "averageRank": 16,
+        "dtcScore": "27.15",
+        "hobbyScore": "0.00",
+        "rank": 221
       },
       {
         "userId": "aLBNksoe8l0W",
@@ -17952,7 +18616,7 @@
         "averageRank": 47,
         "dtcScore": "27.11",
         "hobbyScore": "0.00",
-        "rank": 215
+        "rank": 222
       },
       {
         "userId": "jpWZbAxmUtZm",
@@ -17999,7 +18663,7 @@
         "averageRank": 11,
         "dtcScore": "26.85",
         "hobbyScore": "0.00",
-        "rank": 216
+        "rank": 223
       },
       {
         "userId": "mk6dT44n7q3o",
@@ -18040,7 +18704,7 @@
         "averageRank": 11,
         "dtcScore": "26.85",
         "hobbyScore": "0.00",
-        "rank": 217
+        "rank": 224
       },
       {
         "userId": "8L41BG5K90",
@@ -18087,7 +18751,7 @@
         "averageRank": 20,
         "dtcScore": "26.77",
         "hobbyScore": "0.00",
-        "rank": 218
+        "rank": 225
       },
       {
         "userId": "lBT69fezWmar",
@@ -18146,7 +18810,7 @@
         "averageRank": "24.0",
         "dtcScore": "26.37",
         "hobbyScore": "0.00",
-        "rank": 219
+        "rank": 226
       },
       {
         "userId": "NkjhsVr6Jl",
@@ -18193,48 +18857,7 @@
         "averageRank": 50,
         "dtcScore": "25.84",
         "hobbyScore": "0.00",
-        "rank": 220
-      },
-      {
-        "userId": "qTCSj5tdkoqt",
-        "name": "Geert Verhoeven",
-        "numEvents": 1,
-        "armies": [
-          {
-            "name": "Orks",
-            "count": 1,
-            "score": 25.61,
-            "events": [
-              {
-                "name": "Madness in the middle",
-                "eventId": "6xvgs87zYbPU",
-                "numberOfRounds": 4,
-                "eventDtcScore": "25.61"
-              }
-            ]
-          }
-        ],
-        "teams": [],
-        "events": [
-          {
-            "name": "Madness in the middle",
-            "eventId": "6xvgs87zYbPU",
-            "numberOfRounds": 4,
-            "eventDtcScore": "25.61",
-            "eventHobbyScore": "0.00",
-            "userId": "qTCSj5tdkoqt",
-            "rank": 48,
-            "army": "Orks",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          }
-        ],
-        "numWins": 1,
-        "totalRank": 48,
-        "averageRank": 48,
-        "dtcScore": "25.61",
-        "hobbyScore": "0.00",
-        "rank": 221
+        "rank": 227
       },
       {
         "userId": "72NCAEEUG3",
@@ -18319,7 +18942,7 @@
         "averageRank": "20.0",
         "dtcScore": "24.62",
         "hobbyScore": "2.00",
-        "rank": 222
+        "rank": 228
       },
       {
         "userId": "W3zjZVcovdG6",
@@ -18360,7 +18983,7 @@
         "averageRank": 21,
         "dtcScore": "24.33",
         "hobbyScore": "0.00",
-        "rank": 223
+        "rank": 229
       },
       {
         "userId": "Bsd79VdSYN",
@@ -18407,7 +19030,7 @@
         "averageRank": 17,
         "dtcScore": "24.13",
         "hobbyScore": "0.00",
-        "rank": 224
+        "rank": 230
       },
       {
         "userId": "vpEWj1fFMR8q",
@@ -18454,7 +19077,7 @@
         "averageRank": 49,
         "dtcScore": "24.10",
         "hobbyScore": "0.00",
-        "rank": 225
+        "rank": 231
       },
       {
         "userId": "VPwDMS0dL6cK",
@@ -18501,7 +19124,7 @@
         "averageRank": 50,
         "dtcScore": "22.59",
         "hobbyScore": "0.00",
-        "rank": 226
+        "rank": 232
       },
       {
         "userId": "GjKOIqx1nz",
@@ -18548,7 +19171,7 @@
         "averageRank": 29,
         "dtcScore": "22.20",
         "hobbyScore": "0.00",
-        "rank": 227
+        "rank": 233
       },
       {
         "userId": "D6N1EGERER",
@@ -18595,7 +19218,7 @@
         "averageRank": 22,
         "dtcScore": "21.90",
         "hobbyScore": "0.00",
-        "rank": 228
+        "rank": 234
       },
       {
         "userId": "BYXUUNPEL4",
@@ -18642,7 +19265,7 @@
         "averageRank": 18,
         "dtcScore": "21.12",
         "hobbyScore": "0.00",
-        "rank": 229
+        "rank": 235
       },
       {
         "userId": "PTgIIEf2U7",
@@ -18707,7 +19330,7 @@
         "averageRank": "39.5",
         "dtcScore": "20.80",
         "hobbyScore": "0.00",
-        "rank": 230
+        "rank": 236
       },
       {
         "userId": "BqvcqiEDCWue",
@@ -18748,7 +19371,54 @@
         "averageRank": 19,
         "dtcScore": "18.10",
         "hobbyScore": "0.00",
-        "rank": 231
+        "rank": 237
+      },
+      {
+        "userId": "chyRBlMMCue5",
+        "name": "Justin Seeger",
+        "numEvents": 1,
+        "armies": [
+          {
+            "name": "Adepta Sororitas",
+            "count": 1,
+            "score": 18.1,
+            "events": [
+              {
+                "name": "Xterminatus before Xmas",
+                "eventId": "yj0Gx1XG48Ka",
+                "numberOfRounds": 3,
+                "eventDtcScore": "18.10"
+              }
+            ]
+          }
+        ],
+        "teams": [
+          {
+            "name": "The Duck Knights",
+            "count": 1
+          }
+        ],
+        "events": [
+          {
+            "name": "Xterminatus before Xmas",
+            "eventId": "yj0Gx1XG48Ka",
+            "numberOfRounds": 3,
+            "eventDtcScore": "18.10",
+            "eventHobbyScore": "0.00",
+            "userId": "chyRBlMMCue5",
+            "rank": 19,
+            "army": "Adepta Sororitas",
+            "team": "The Duck Knights",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          }
+        ],
+        "numWins": 1,
+        "totalRank": 19,
+        "averageRank": 19,
+        "dtcScore": "18.10",
+        "hobbyScore": "0.00",
+        "rank": 238
       },
       {
         "userId": "EYJ8XTLzaAZV",
@@ -18789,7 +19459,7 @@
         "averageRank": 53,
         "dtcScore": "18.08",
         "hobbyScore": "0.00",
-        "rank": 232
+        "rank": 239
       },
       {
         "userId": "UEE17HPY8C",
@@ -18836,7 +19506,7 @@
         "averageRank": 32,
         "dtcScore": "16.65",
         "hobbyScore": "0.00",
-        "rank": 233
+        "rank": 240
       },
       {
         "userId": "TQ04G1ANKC",
@@ -18883,7 +19553,7 @@
         "averageRank": 55,
         "dtcScore": "16.61",
         "hobbyScore": "0.00",
-        "rank": 234
+        "rank": 241
       },
       {
         "userId": "yG1DsH13TLdB",
@@ -18930,7 +19600,7 @@
         "averageRank": 54,
         "dtcScore": "16.57",
         "hobbyScore": "0.00",
-        "rank": 235
+        "rank": 242
       },
       {
         "userId": "GVFWNJRQYF",
@@ -18977,7 +19647,7 @@
         "averageRank": 18,
         "dtcScore": "16.41",
         "hobbyScore": "0.00",
-        "rank": 236
+        "rank": 243
       },
       {
         "userId": "Dsp9z0Y7a99q",
@@ -19024,7 +19694,7 @@
         "averageRank": 29,
         "dtcScore": "16.36",
         "hobbyScore": "0.00",
-        "rank": 237
+        "rank": 244
       },
       {
         "userId": "6VDalvDGK1Zi",
@@ -19065,7 +19735,7 @@
         "averageRank": 15,
         "dtcScore": "15.96",
         "hobbyScore": "0.00",
-        "rank": 238
+        "rank": 245
       },
       {
         "userId": "AMMLW31QTV",
@@ -19164,7 +19834,7 @@
         "averageRank": "25.3",
         "dtcScore": "15.49",
         "hobbyScore": "0.00",
-        "rank": 239
+        "rank": 246
       },
       {
         "userId": "hKzEZuW2HO",
@@ -19211,7 +19881,7 @@
         "averageRank": 20,
         "dtcScore": "15.08",
         "hobbyScore": "3.00",
-        "rank": 240
+        "rank": 247
       },
       {
         "userId": "fmGDFJgokShe",
@@ -19252,7 +19922,7 @@
         "averageRank": 25,
         "dtcScore": "14.60",
         "hobbyScore": "0.00",
-        "rank": 241
+        "rank": 248
       },
       {
         "userId": "5AaBvsqswDJe",
@@ -19293,7 +19963,7 @@
         "averageRank": 25,
         "dtcScore": "14.60",
         "hobbyScore": "0.00",
-        "rank": 242
+        "rank": 249
       },
       {
         "userId": "WHTMXCTK8N",
@@ -19340,7 +20010,7 @@
         "averageRank": 17,
         "dtcScore": "14.40",
         "hobbyScore": "0.00",
-        "rank": 243
+        "rank": 250
       },
       {
         "userId": "JwSr7VbDXYdT",
@@ -19387,7 +20057,7 @@
         "averageRank": 30,
         "dtcScore": "14.31",
         "hobbyScore": "0.00",
-        "rank": 244
+        "rank": 251
       },
       {
         "userId": "4q8LJfdpiGy2",
@@ -19453,7 +20123,7 @@
         "averageRank": "20.0",
         "dtcScore": "13.58",
         "hobbyScore": "0.00",
-        "rank": 245
+        "rank": 252
       },
       {
         "userId": "0Qxqew5eIcql",
@@ -19494,7 +20164,7 @@
         "averageRank": 14,
         "dtcScore": "13.42",
         "hobbyScore": "0.00",
-        "rank": 246
+        "rank": 253
       },
       {
         "userId": "T9FTA70QD7",
@@ -19541,7 +20211,7 @@
         "averageRank": 19,
         "dtcScore": "13.13",
         "hobbyScore": "0.00",
-        "rank": 247
+        "rank": 254
       },
       {
         "userId": "Nq7WqlykQWpQ",
@@ -19582,7 +20252,7 @@
         "averageRank": 19,
         "dtcScore": "13.13",
         "hobbyScore": "0.00",
-        "rank": 248
+        "rank": 255
       },
       {
         "userId": "14VQYTRLEW",
@@ -19623,7 +20293,7 @@
         "averageRank": 19,
         "dtcScore": "13.13",
         "hobbyScore": "0.00",
-        "rank": 249
+        "rank": 256
       },
       {
         "userId": "L9ENNV6P84",
@@ -19670,7 +20340,7 @@
         "averageRank": 57,
         "dtcScore": "12.92",
         "hobbyScore": "0.00",
-        "rank": 250
+        "rank": 257
       },
       {
         "userId": "BDbhTMwrNqgE",
@@ -19717,7 +20387,7 @@
         "averageRank": 31,
         "dtcScore": "12.27",
         "hobbyScore": "0.00",
-        "rank": 251
+        "rank": 258
       },
       {
         "userId": "wOfUwtWljPlI",
@@ -19758,7 +20428,7 @@
         "averageRank": 26,
         "dtcScore": "12.17",
         "hobbyScore": "0.00",
-        "rank": 252
+        "rank": 259
       },
       {
         "userId": "KG4JN44VQ7",
@@ -19805,29 +20475,23 @@
         "averageRank": 26,
         "dtcScore": "12.17",
         "hobbyScore": "0.00",
-        "rank": 253
+        "rank": 260
       },
       {
-        "userId": "EtUqtfzfnjna",
-        "name": "Wouter Luiten",
-        "numEvents": 2,
+        "userId": "VsnTyVIutZIF",
+        "name": "Dennis van Weert",
+        "numEvents": 1,
         "armies": [
           {
-            "name": "Chaos Space Marines",
-            "count": 2,
-            "score": 12.14,
+            "name": "Chaos Daemons",
+            "count": 1,
+            "score": 12.07,
             "events": [
               {
-                "name": "The Phoenix GT: End of Summer Showdown",
-                "eventId": "dxdECTvyLgQH",
-                "numberOfRounds": 5,
-                "eventDtcScore": "4.76"
-              },
-              {
-                "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
-                "eventId": "v8uZ5pThBjTK",
-                "numberOfRounds": 5,
-                "eventDtcScore": "7.38"
+                "name": "Xterminatus before Xmas",
+                "eventId": "yj0Gx1XG48Ka",
+                "numberOfRounds": 3,
+                "eventDtcScore": "12.07"
               }
             ]
           }
@@ -19835,36 +20499,24 @@
         "teams": [],
         "events": [
           {
-            "name": "The Phoenix GT 2026 – Warhammer 40K Grand Tournament",
-            "eventId": "v8uZ5pThBjTK",
-            "numberOfRounds": 5,
-            "eventDtcScore": "7.38",
+            "name": "Xterminatus before Xmas",
+            "eventId": "yj0Gx1XG48Ka",
+            "numberOfRounds": 3,
+            "eventDtcScore": "12.07",
             "eventHobbyScore": "0.00",
-            "userId": "EtUqtfzfnjna",
-            "rank": 60,
-            "army": "Chaos Space Marines",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          },
-          {
-            "name": "The Phoenix GT: End of Summer Showdown",
-            "eventId": "dxdECTvyLgQH",
-            "numberOfRounds": 5,
-            "eventDtcScore": "4.76",
-            "eventHobbyScore": "0.00",
-            "userId": "EtUqtfzfnjna",
-            "rank": 72,
-            "army": "Chaos Space Marines",
+            "userId": "VsnTyVIutZIF",
+            "rank": 21,
+            "army": "Chaos Daemons",
             "usedForRankings": true,
             "usedForHobbyRankings": true
           }
         ],
-        "numWins": 1,
-        "totalRank": 132,
-        "averageRank": "66.0",
-        "dtcScore": "12.14",
+        "numWins": 0,
+        "totalRank": 21,
+        "averageRank": 21,
+        "dtcScore": "12.07",
         "hobbyScore": "0.00",
-        "rank": 254
+        "rank": 261
       },
       {
         "userId": "an24uV3FuV",
@@ -19911,7 +20563,7 @@
         "averageRank": 57,
         "dtcScore": "12.05",
         "hobbyScore": "0.00",
-        "rank": 255
+        "rank": 262
       },
       {
         "userId": "yNvCWMm1gz",
@@ -19958,7 +20610,7 @@
         "averageRank": 21,
         "dtcScore": "12.02",
         "hobbyScore": "0.00",
-        "rank": 256
+        "rank": 263
       },
       {
         "userId": "o2epwoAOyvVj",
@@ -20031,7 +20683,7 @@
         "averageRank": "33.0",
         "dtcScore": "11.68",
         "hobbyScore": "0.00",
-        "rank": 257
+        "rank": 264
       },
       {
         "userId": "q4bDbMJ1iZ1V",
@@ -20072,7 +20724,7 @@
         "averageRank": 17,
         "dtcScore": "11.35",
         "hobbyScore": "0.00",
-        "rank": 258
+        "rank": 265
       },
       {
         "userId": "DrZy8MS6X46p",
@@ -20119,7 +20771,7 @@
         "averageRank": 68,
         "dtcScore": "11.11",
         "hobbyScore": "0.00",
-        "rank": 259
+        "rank": 266
       },
       {
         "userId": "dvDlKjJu8Yem",
@@ -20160,7 +20812,7 @@
         "averageRank": 35,
         "dtcScore": "11.10",
         "hobbyScore": "0.00",
-        "rank": 260
+        "rank": 267
       },
       {
         "userId": "HE7UB31UV7",
@@ -20201,7 +20853,7 @@
         "averageRank": 18,
         "dtcScore": "10.80",
         "hobbyScore": "0.00",
-        "rank": 261
+        "rank": 268
       },
       {
         "userId": "4lFot8AzLQXd",
@@ -20248,7 +20900,7 @@
         "averageRank": 58,
         "dtcScore": "10.54",
         "hobbyScore": "3.00",
-        "rank": 262
+        "rank": 269
       },
       {
         "userId": "40CPTKYPF4",
@@ -20295,7 +20947,7 @@
         "averageRank": 32,
         "dtcScore": "10.22",
         "hobbyScore": "0.00",
-        "rank": 263
+        "rank": 270
       },
       {
         "userId": "Q9CKZAF7Bh",
@@ -20361,7 +21013,7 @@
         "averageRank": "20.5",
         "dtcScore": "10.02",
         "hobbyScore": "0.00",
-        "rank": 264
+        "rank": 271
       },
       {
         "userId": "abU1tEmMwCeI",
@@ -20408,7 +21060,7 @@
         "averageRank": 27,
         "dtcScore": "9.73",
         "hobbyScore": "0.00",
-        "rank": 265
+        "rank": 272
       },
       {
         "userId": "km5h6YdjnNMq",
@@ -20455,7 +21107,7 @@
         "averageRank": 36,
         "dtcScore": "9.25",
         "hobbyScore": "0.00",
-        "rank": 266
+        "rank": 273
       },
       {
         "userId": "0YJ8QK2CDK",
@@ -20502,7 +21154,7 @@
         "averageRank": 59,
         "dtcScore": "9.23",
         "hobbyScore": "0.00",
-        "rank": 267
+        "rank": 274
       },
       {
         "userId": "FCA6686R95",
@@ -20549,7 +21201,7 @@
         "averageRank": 22,
         "dtcScore": "9.05",
         "hobbyScore": "0.00",
-        "rank": 268
+        "rank": 275
       },
       {
         "userId": "rLJFY0arGU",
@@ -20596,7 +21248,7 @@
         "averageRank": 22,
         "dtcScore": "9.05",
         "hobbyScore": "0.00",
-        "rank": 269
+        "rank": 276
       },
       {
         "userId": "6ElFaPuI4TJ4",
@@ -20637,48 +21289,7 @@
         "averageRank": 22,
         "dtcScore": "9.05",
         "hobbyScore": "0.00",
-        "rank": 270
-      },
-      {
-        "userId": "Vwj4VVcWWnkE",
-        "name": "Dominik Jasper",
-        "numEvents": 1,
-        "armies": [
-          {
-            "name": "Chaos Space Marines",
-            "count": 1,
-            "score": 9.04,
-            "events": [
-              {
-                "name": "Madness in the middle",
-                "eventId": "6xvgs87zYbPU",
-                "numberOfRounds": 4,
-                "eventDtcScore": "9.04"
-              }
-            ]
-          }
-        ],
-        "teams": [],
-        "events": [
-          {
-            "name": "Madness in the middle",
-            "eventId": "6xvgs87zYbPU",
-            "numberOfRounds": 4,
-            "eventDtcScore": "9.04",
-            "eventHobbyScore": "0.00",
-            "userId": "Vwj4VVcWWnkE",
-            "rank": 59,
-            "army": "Chaos Space Marines",
-            "usedForRankings": true,
-            "usedForHobbyRankings": true
-          }
-        ],
-        "numWins": 1,
-        "totalRank": 59,
-        "averageRank": 59,
-        "dtcScore": "9.04",
-        "hobbyScore": "0.00",
-        "rank": 271
+        "rank": 277
       },
       {
         "userId": "pXQyCB0xiqJG",
@@ -20719,7 +21330,7 @@
         "averageRank": 15,
         "dtcScore": "8.95",
         "hobbyScore": "0.00",
-        "rank": 272
+        "rank": 278
       },
       {
         "userId": "AgXFlhWaE7Fx",
@@ -20766,7 +21377,7 @@
         "averageRank": 37,
         "dtcScore": "7.40",
         "hobbyScore": "0.00",
-        "rank": 273
+        "rank": 279
       },
       {
         "userId": "2AguD8ilkpej",
@@ -20807,7 +21418,7 @@
         "averageRank": 28,
         "dtcScore": "7.30",
         "hobbyScore": "0.00",
-        "rank": 274
+        "rank": 280
       },
       {
         "userId": "7R35THCV43",
@@ -20854,7 +21465,7 @@
         "averageRank": 19,
         "dtcScore": "7.20",
         "hobbyScore": "0.00",
-        "rank": 275
+        "rank": 281
       },
       {
         "userId": "WjTlXmCgWHk0",
@@ -20895,7 +21506,7 @@
         "averageRank": 19,
         "dtcScore": "7.20",
         "hobbyScore": "0.00",
-        "rank": 276
+        "rank": 282
       },
       {
         "userId": "5MKL5G9HAB",
@@ -20942,7 +21553,7 @@
         "averageRank": 34,
         "dtcScore": "6.13",
         "hobbyScore": "0.00",
-        "rank": 277
+        "rank": 283
       },
       {
         "userId": "PLQQ5ML884",
@@ -20989,7 +21600,54 @@
         "averageRank": 61,
         "dtcScore": "6.03",
         "hobbyScore": "0.00",
-        "rank": 278
+        "rank": 284
+      },
+      {
+        "userId": "fLRriuuQo7nv",
+        "name": "Titus Engel",
+        "numEvents": 1,
+        "armies": [
+          {
+            "name": "Astra Militarum",
+            "count": 1,
+            "score": 6.03,
+            "events": [
+              {
+                "name": "Xterminatus before Xmas",
+                "eventId": "yj0Gx1XG48Ka",
+                "numberOfRounds": 3,
+                "eventDtcScore": "6.03"
+              }
+            ]
+          }
+        ],
+        "teams": [
+          {
+            "name": "Sector 070",
+            "count": 1
+          }
+        ],
+        "events": [
+          {
+            "name": "Xterminatus before Xmas",
+            "eventId": "yj0Gx1XG48Ka",
+            "numberOfRounds": 3,
+            "eventDtcScore": "6.03",
+            "eventHobbyScore": "0.00",
+            "userId": "fLRriuuQo7nv",
+            "rank": 23,
+            "army": "Astra Militarum",
+            "team": "Sector 070",
+            "usedForRankings": true,
+            "usedForHobbyRankings": true
+          }
+        ],
+        "numWins": 0,
+        "totalRank": 23,
+        "averageRank": 23,
+        "dtcScore": "6.03",
+        "hobbyScore": "0.00",
+        "rank": 285
       },
       {
         "userId": "BaPjUBIrJxrI",
@@ -21036,7 +21694,7 @@
         "averageRank": 38,
         "dtcScore": "5.55",
         "hobbyScore": "0.00",
-        "rank": 279
+        "rank": 286
       },
       {
         "userId": "SRjWdxDInyu6",
@@ -21083,7 +21741,7 @@
         "averageRank": 38,
         "dtcScore": "5.55",
         "hobbyScore": "0.00",
-        "rank": 280
+        "rank": 287
       },
       {
         "userId": "jDgTaBBCgkju",
@@ -21124,7 +21782,7 @@
         "averageRank": 62,
         "dtcScore": "4.52",
         "hobbyScore": "0.00",
-        "rank": 281
+        "rank": 288
       },
       {
         "userId": "XVunFZw3aBGf",
@@ -21165,7 +21823,7 @@
         "averageRank": 16,
         "dtcScore": "4.47",
         "hobbyScore": "0.00",
-        "rank": 282
+        "rank": 289
       },
       {
         "userId": "NVY3JKG5MW",
@@ -21212,7 +21870,7 @@
         "averageRank": 16,
         "dtcScore": "4.47",
         "hobbyScore": "0.00",
-        "rank": 283
+        "rank": 290
       },
       {
         "userId": "U959OEPneaAs",
@@ -21253,7 +21911,7 @@
         "averageRank": 39,
         "dtcScore": "3.70",
         "hobbyScore": "0.00",
-        "rank": 284
+        "rank": 291
       },
       {
         "userId": "ow2zFlOyiz",
@@ -21294,7 +21952,7 @@
         "averageRank": 73,
         "dtcScore": "3.17",
         "hobbyScore": "1.00",
-        "rank": 285
+        "rank": 292
       },
       {
         "userId": "gMcFThB4udb2",
@@ -21335,7 +21993,7 @@
         "averageRank": 63,
         "dtcScore": "3.01",
         "hobbyScore": "0.00",
-        "rank": 286
+        "rank": 293
       },
       {
         "userId": "9YDM6RMUGT",
@@ -21382,7 +22040,7 @@
         "averageRank": 40,
         "dtcScore": "1.85",
         "hobbyScore": "0.00",
-        "rank": 287
+        "rank": 294
       },
       {
         "userId": "ytLe6rcOcDD7",
@@ -21429,7 +22087,7 @@
         "averageRank": 63,
         "dtcScore": "1.85",
         "hobbyScore": "0.00",
-        "rank": 288
+        "rank": 295
       },
       {
         "userId": "GqttOV51Hap3",
@@ -21470,7 +22128,7 @@
         "averageRank": 40,
         "dtcScore": "1.85",
         "hobbyScore": "0.00",
-        "rank": 289
+        "rank": 296
       },
       {
         "userId": "uD8iv7atHq3H",
@@ -21517,7 +22175,7 @@
         "averageRank": 64,
         "dtcScore": "1.51",
         "hobbyScore": "0.00",
-        "rank": 290
+        "rank": 297
       }
     ]
   },
